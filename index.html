@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="CohereWorld reinforces spatial and long-horizon consistency in interactive world models. Explore synchronized video comparisons, cross-action rewards, and CohereBench results.">
+<meta name="theme-color" content="#102f34"><meta property="og:title" content="CohereWorld — A coherent world across actions and time"><meta property="og:description" content="Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models"><meta property="og:type" content="website"><meta property="og:image" content="assets/images/social-preview.png">
+<title>CohereWorld · Spatial & Long-Horizon Consistency</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=ac6a2295c7f3">
+<script src="data.js" defer></script><script src="app.js?v=a499aec7dc1e" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><a class="brand" href="#top" aria-label="CohereWorld home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M29 8a15 15 0 1 0 3 22M11 32a15 15 0 1 0-3-22"/><circle cx="29" cy="8" r="3"/><circle cx="11" cy="32" r="3"/></svg><span>CohereWorld</span></a><nav aria-label="Main navigation"><a href="#demos">Demos</a><a href="#method">Method</a><a href="#cross">Rewards</a><a href="#benchmark">CohereBench</a><a href="#results">Results</a><a class="nav-paper release-pending" role="link" aria-disabled="true" data-resource="paper">Paper <small>Coming soon</small></a><a class="nav-code release-pending" role="link" aria-disabled="true" data-resource="github" title="Code · Coming soon">Code <small>Coming soon</small></a></nav></header>
+<nav class="page-toc" id="page-toc" aria-label="On this page"><p class="page-toc-title">On this page</p><ol><li><a href="#top" aria-current="location">Overview</a></li><li><a href="#demos">Demos</a></li><li><a href="#idea">Motivation</a></li><li><a href="#method">CohereWorld</a></li><li><a href="#cross">Reward computation</a></li><li><a href="#benchmark">CohereBench</a></li><li><a href="#results">Results</a></li><li><a href="#citation">Resources</a></li></ol></nav>
+<main id="main">
+<section class="hero wrap" id="top">
+<div class="eyebrow"><span class="mini-orbit" aria-hidden="true"></span><span class="hero-positioning">Consistency-Driven RL Post-Training for Interactive World Models</span></div>
+<h1>Cohere<span>World</span></h1>
+<p class="paper-title">Reinforcing Spatial and Long-Horizon Consistency<br class="desktop-break"> in Interactive World Models</p>
+<p class="hero-line">A coherent world across actions and time.</p>
+<div class="authors" aria-label="Authors">
+<span class="author">Junyuan Xiao<sup class="author-number">1</sup></span><span class="author">Yawen Shao<sup class="author-number">2</sup></span><span class="author">Siyu Ren<sup class="author-number">3</sup></span><span class="author">Xin Zhou<sup class="author-number">4</sup></span><span class="author">Jingqi Tian<sup class="author-number">1</sup></span><span class="author">Cheng Chen<sup class="author-number">4</sup></span><span class="author">Kepan Nan<sup class="author-number">5</sup></span><span class="author">Chen Zhao<sup class="author-number">5</sup></span><span class="author">Zhennan Chen<sup class="author-number">5</sup></span><span class="author">Zhehan Kan<sup class="author-number">1</sup></span><span class="author">Yanlin Liu<sup class="author-number">1</sup></span><span class="author">FengJiao Chen<sup class="author-number">3</sup></span><span class="author">Xuezhi Cao<sup class="author-number">3</sup></span><span class="author">Wenming Yang<sup class="author-number">1</sup><sup>*</sup></span><span class="author">Dingkang Liang<sup class="author-number">4</sup></span>
+</div>
+<p class="affiliations" aria-label="Author affiliations"><span class="affiliation affiliation-tsinghua"><span class="institution-mark"><img src="assets/icons/institutions/tsinghua.jpg" alt="" aria-hidden="true"></span><span class="institution-name"><sup class="institution-number">1</sup>Tsinghua University</span></span><span class="affiliation affiliation-ustc"><span class="institution-mark"><img src="assets/icons/institutions/ustc.png" alt="" aria-hidden="true"></span><span class="institution-name"><sup class="institution-number">2</sup>University of Science and Technology of China</span></span><span class="affiliation affiliation-longcat"><span class="institution-mark"><img src="assets/icons/institutions/longcat.png" alt="" aria-hidden="true"></span><span class="institution-name"><sup class="institution-number">3</sup>Meituan</span></span><span class="affiliation affiliation-hust"><span class="institution-mark"><img src="assets/icons/institutions/hust.png" alt="" aria-hidden="true"></span><span class="institution-name"><sup class="institution-number">4</sup>Huazhong University of Science and Technology</span></span><span class="affiliation affiliation-nju"><span class="institution-mark"><img src="assets/icons/institutions/nju.png" alt="" aria-hidden="true"></span><span class="institution-name"><sup class="institution-number">5</sup>Nanjing University</span></span></p>
+<p class="correspondence">* Corresponding author</p>
+<div class="hero-actions"><a class="button primary" href="#demos"><svg class="demo-search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>Demos</a><a class="button secondary release-pending" role="link" aria-disabled="true" data-resource="paper"><span class="resource-label"><img class="resource-icon arxiv-icon" src="assets/icons/arxiv.svg" alt="" width="18" height="18" aria-hidden="true"><span>Paper</span></span><small>Coming soon</small></a><a class="button secondary release-pending" role="link" aria-disabled="true" data-resource="github"><span class="resource-label"><img class="resource-icon github-icon" src="assets/icons/github.svg" alt="" width="18" height="18" aria-hidden="true"><span>Code</span></span><small>Coming soon</small></a><a class="button secondary release-pending" role="link" aria-disabled="true" data-resource="dataset"><span class="resource-label"><img class="resource-icon huggingface-icon" src="assets/icons/huggingface.svg" alt="" width="21" height="21" aria-hidden="true"><span>CohereData</span></span><small>Coming soon</small></a><a class="button secondary citation-button" href="#citation"><span class="resource-label"><svg class="citation-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 5h6v7H7c0 3-1 5-4 6v-3c1.5-.7 2-1.5 2-3H4zM14 5h6v7h-3c0 3-1 5-4 6v-3c1.5-.7 2-1.5 2-3h-1z"/></svg><span>Citation</span></span><small class="release-status">Coming soon</small></a></div>
+</section>
+
+<section class="demo-section wrap" id="demos" aria-labelledby="demo-heading">
+<div class="section-heading"><div><div class="eyebrow">See consistency in motion</div><h2 id="demo-heading">Explore. Return. <em>Recognize.</em></h2></div><p>Compare scene preservation at matched revisits and successive returns.</p></div>
+<div class="demo-task-tabs" role="tablist" aria-label="Loop evaluation type">
+<button id="task-repeated" role="tab" data-task="Repeated Loop" aria-selected="true" aria-controls="demo-task-panel" tabindex="0"><span class="task-tab-title">Repeated Loop <small class="task-scene-label">Multiple scenes</small></span><span class="task-tab-detail">Four returns · accumulated scene drift</span></button>
+<button id="task-single" role="tab" data-task="Single Loop" aria-selected="false" aria-controls="demo-task-panel" tabindex="-1"><span class="task-tab-title">Single Loop <small class="task-scene-label">Multiple scenes</small></span><span class="task-tab-detail">One excursion · pose-matched revisits</span></button>
+</div>
+<p class="demo-task-description" id="task-description" role="status">Inspect four successive returns along repeated action cycles, without resetting the initial observation.</p>
+<div id="demo-task-panel" role="tabpanel" aria-labelledby="task-repeated">
+<div class="cinema" id="cinema">
+<div class="cinema-top"><div><span class="scene-kicker" id="scene-task">Repeated Loop · 381 frames</span><h3 id="scene-title">Living room</h3></div><div class="cinema-options"><label class="select-shell"><span class="sr-only">Comparison model</span><select id="model-select"><option value="G13">WorldCompass</option><option value="G1">WorldPlay</option><option value="LBV2_FAST">LingBot-v2</option></select></label><button class="subtle-button" id="four-toggle" aria-pressed="false">Show all 4 models</button></div></div>
+<p id="model-availability" class="model-availability" role="status" hidden></p><div class="video-grid" id="video-grid"></div>
+<div class="player-error" id="player-error" role="status" hidden></div>
+<div class="transport"><button id="play-toggle" class="play-button" aria-label="Play synchronized videos"><svg viewBox="0 0 20 20"><path d="m7 4 10 6-10 6z"/></svg></button><button id="replay" class="icon-button" aria-label="Replay from the initial frame"><svg viewBox="0 0 20 20"><path d="M4 7a7 7 0 1 1-1 7M4 2v5h5"/></svg></button><div class="timeline"><input id="timeline" type="range" min="1" max="381" value="1" aria-label="Synchronized frame"><div class="timeline-meta"><span id="play-state">Ready · synchronized playback</span><span id="frame-counter">Frame 1 / 381</span></div></div><label class="select-shell speed"><span class="sr-only">Playback speed</span><select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label></div>
+<div class="keyframe-bar" id="keyframes"></div>
+<div class="cinema-bottom"><p id="scene-description"></p><div class="compare-buttons"><button id="compare-paired" class="subtle-button" aria-pressed="false">Compare matched views</button><button id="compare-initial" class="subtle-button" aria-pressed="false">Compare with initial view</button></div></div>
+<div class="reference-comparison" id="reference-comparison" hidden></div><details id="return-strip" hidden><summary>Inspect the four returns</summary><div id="return-frames"></div></details>
+</div>
+<div class="scene-strip" id="scene-strip" aria-label="Choose a Repeated Loop scene"></div>
+</div>
+<div class="demo-foot"><p>Selected evaluation rollouts · Native 832 × 480 video · Pre-recorded, not live generation</p><details><summary>Comparison protocol</summary><p>Videos share the scene and action program and are synchronized by frame index. Single Loop revisits use matched target camera poses; generated views can still drift. Repeated Loop examples show four returns without resetting the initial observation. HY-based models use 50-step AR inference; LingBot-v2 uses its native 4-step protocol. These are illustrative comparisons, not equal-compute experiments.</p></details></div>
+</section>
+
+<section class="intro wrap narrow" id="idea"><div class="eyebrow">Motivation</div><h2>Different observations.<br><em>One persistent world.</em></h2><p>RL post-training for action following and visual quality typically samples multiple candidate rollouts under the same action condition and ranks them by reward. These objectives primarily assess each candidate’s action execution and visual quality.</p>
+<p><strong>Our central insight is that observations from different action branches and subsequent revisits should jointly describe the same persistent world.</strong></p>
+<p><strong>Cross-action branch consistency</strong> requires branches generated under different actions from a shared history to preserve the identity and 3D structure of jointly visible static content. <strong>Long-horizon loop consistency</strong> requires recovery of previously observed static scenes at the origin and intermediate revisits with matching target camera poses along reversible trajectories.</p>
+<p>CohereWorld constructs relational supervision from online-generated candidates and uses these two complementary consistency rewards for RL post-training, strengthening spatial and long-horizon consistency without modifying the model architecture or adding an extra supervised fine-tuning stage.</p>
+<details class="abstract"><summary>Read the full abstract</summary><p>Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched action branches from a shared history, while the Long-Horizon Loop Consistency Reward evaluates scene recovery at pose-matched revisits along closed camera trajectories. Both rewards combine semantic and geometric feedback, with cross-action supervision additionally anchoring information preservation to the last history observation. Together with action-following and visual-quality feedback, they form a three-level reward framework. Stagewise reward training progresses from action-and-quality warm-up to cross-action training and then loop training, with no reward evaluation or optimization at inference. We further introduce CohereBench and the accompanying CohereData to support consistency training and evaluate cross-action scene preservation and single- and repeated-loop consistency over short, medium, and long horizons. Experiments demonstrate leading cross-action and loop consistency on CohereBench and improved subject and background consistency on VBench. Systematic ablations validate the benefits of our consistency rewards and stagewise training.</p></details></section>
+
+<section class="method wrap" id="method" aria-labelledby="method-heading">
+<div class="method-intro">
+<div>
+<div class="eyebrow">Our method</div>
+<h2 id="method-heading">Cohere<span>World</span></h2>
+<p class="method-subtitle">Three levels of feedback.<br><em>A stagewise path to consistency.</em></p>
+</div>
+<div class="method-lead">
+<p><strong>CohereWorld is a reinforcement learning post-training framework for spatial and long-horizon consistency.</strong> We turn cross-action branches and camera revisits into complementary consistency rewards, combining them with action-following and quality feedback in a three-level reward framework.</p>
+<p>Stagewise Reward Training progresses from action-and-quality warm-up to cross-action training and then loop training.</p>
+</div>
+</div>
+<figure class="method-overview">
+<button class="figure-button" data-lightbox="assets/images/overview.svg" data-title="CohereWorld method overview"><img src="assets/images/overview.svg" alt="CohereWorld method overview showing relation-aware rollouts, three-level rewards, DiffusionNFT policy updates and three-stage reward training" loading="lazy"></button>
+<figcaption><span>Relation-aware rollouts · Three-level reward · Stagewise Reward Training</span><a class="download-link" href="assets/documents/cohereworld-overview.pdf" target="_blank" rel="noopener">Open original vector PDF</a></figcaption>
+</figure>
+<div class="method-layout">
+<div class="method-copy">
+<h3>Three-level reward</h3>
+<ol class="reward-list">
+<li><span class="reward-line base"></span><div><h4>Action following &amp; quality preservation</h4><p>Score each candidate for camera-action accuracy and HPSv3 quality preservation throughout training.</p></div></li>
+<li><span class="reward-line cross"></span><div><h4>Cross-Action Branch Consistency Reward</h4><p>Compare noise-matched branches from a shared history using geometry-aligned semantic correspondence and depth consistency. The last history frame anchors information preservation.</p></div></li>
+<li><span class="reward-line loop"></span><div><h4>Long-Horizon Loop Consistency Reward</h4><p>Compare intermediate revisits and final returns at matching target camera poses, using global semantic similarity and bidirectional relative depth error.</p></div></li>
+</ol>
+</div>
+<div class="schedule">
+<h3>Stagewise Reward Training</h3>
+<div class="stage-tabs" role="group" aria-label="Training stage">
+<button data-stage="0" aria-pressed="false"><small>Steps 1–20</small>Warm-up</button>
+<button data-stage="1" aria-pressed="false"><small>Steps 21–36</small>Cross-action</button>
+<button data-stage="2" aria-pressed="true"><small>Steps 37–54</small>Loop</button>
+</div>
+<div class="stage-view"><span id="stage-kicker">Stage 3</span><h4 id="stage-title">Long-horizon loop consistency.</h4><p id="stage-description">Switch from cross-action to loop feedback to learn scene recovery at pose-matched intermediate revisits and final returns.</p><div id="active-rewards"></div></div>
+<p class="schedule-note">Each stage continues from the preceding training state. Action-following and visual-quality rewards remain active throughout.</p>
+</div>
+</div>
+<p class="method-optimization"><strong>From consistency feedback to policy updates.</strong> Reward-derived advantages rank candidates for DiffusionNFT updates. The trained model uses the original autoregressive inference procedure, with no reward evaluation or optimization at inference.</p>
+</section>
+
+<section class="cross-section" id="cross"><div class="wrap"><div class="section-heading"><div><div class="eyebrow">Reward computation</div><h2>Different actions.<br><em>Shared scene content.</em></h2></div><p>Inspect geometric alignment, semantic and depth comparisons, and history-anchored information preservation.</p></div>
+<div class="cross-workspace">
+<div class="anchor-rail"><div class="anchor-label"><span class="amber-line"></span>History anchor</div><img id="cross-anchor" alt="Last shared history observation used as the anchor" loading="lazy"><p>The last observation<br>of the shared history</p><div class="branch-symbol" aria-hidden="true"><svg viewBox="0 0 100 40"><path d="M50 0v15M15 40V24q0-9 10-9h50q10 0 10 9v16"/></svg><span>Noise-matched branches</span></div></div>
+<div class="cross-main"><div class="segmented" id="cross-modes" role="group" aria-label="Reward visualization"><button data-mode="views" aria-pressed="true">Original views</button><button data-mode="alignment" aria-pressed="false">Geometric alignment</button><button data-mode="semantic" aria-pressed="false">Semantic & depth</button><button data-mode="anchor" aria-pressed="false">Information preservation</button></div><div class="cross-images"><figure><div class="image-well"><img id="cross-left" alt="Action branch A" loading="lazy"></div><figcaption id="cross-left-label">Action branch A</figcaption></figure><figure><div class="image-well"><img id="cross-right" alt="Action branch B" loading="lazy"></div><figcaption id="cross-right-label">Action branch B</figcaption></figure></div><div class="cross-mask-control"><button id="cross-mask-toggle" class="mask-button" aria-pressed="false" hidden>Show valid scoring mask</button></div><div class="cross-meta"><p id="cross-explanation"></p><label class="select-shell light"><span>Sampling position</span><select id="cross-offset"><option value="4">5 of 9</option><option value="8" selected>9 of 9</option></select></label></div><div class="cross-metrics" id="cross-metrics"></div></div></div>
+<p class="small-note">CohereWorld case cross_125_u057, noise pair 0. Frozen scoring functions replayed on an existing evaluation rollout. Scores describe one sampled position, not the full candidate reward. Projection holes and valid masks are preserved.</p>
+</div></section>
+
+
+
+<section class="benchmark-section" id="benchmark" aria-labelledby="benchmark-heading">
+<div class="wrap">
+<div class="benchmark-grid">
+<div class="benchmark-intro">
+<div class="eyebrow">Evaluation &amp; data</div>
+<h2 id="benchmark-heading">Cohere<span>Bench</span></h2>
+<p class="benchmark-subtitle">Test the world,<br><em>not just a frame.</em></p>
+<p>We introduce <strong>CohereBench</strong>, a new benchmark for evaluating spatial and long-horizon consistency. Four complementary tasks assess scene preservation, action following and visual quality.</p>
+<a class="button secondary" href="#results">View benchmark results</a>
+</div>
+<div class="benchmark-figure-wrap">
+<button class="benchmark-figure figure-button" data-lightbox="assets/images/benchmark.svg" data-title="CohereBench evaluation protocol"><img src="assets/images/benchmark.svg" alt="CohereBench evaluation protocol showing Regular, Single Loop, Repeated Loop, and Cross-Action tasks" loading="lazy"><span>Explore the evaluation protocol</span></button>
+<a class="download-link" href="assets/documents/coherebench-overview.pdf" target="_blank" rel="noopener">Open original vector PDF</a>
+</div>
+</div>
+<div class="benchmark-tasks" aria-label="CohereBench evaluation tasks">
+<article class="benchmark-task benchmark-task-cross">
+<h3>Cross-Action</h3>
+<p>Compare jointly visible content across eight noise-matched branch pairs from a shared history, using 125-frame rollouts.</p>
+<p class="benchmark-metrics">Branch Consistency · Geometric Consistency · Information Retention</p>
+</article>
+<article class="benchmark-task benchmark-task-loop">
+<h3>Single Loop</h3>
+<p>Assess intermediate revisits and the final return along one out-and-back trajectory, using matching target camera poses.</p>
+<p class="benchmark-metrics">Endpoint Consistency · Path Consistency</p>
+</article>
+<article class="benchmark-task benchmark-task-loop">
+<h3>Repeated Loop</h3>
+<p>Measure accumulated drift over four consecutive cycles of a closed trajectory, without resetting generation.</p>
+<p class="benchmark-metrics">Cross-Cycle Phase Consistency · Return Consistency</p>
+</article>
+<article class="benchmark-task benchmark-task-regular">
+<h3>Regular</h3>
+<p>Measure camera-action accuracy and visual quality on ordinary action-conditioned rollouts.</p>
+<p class="benchmark-metrics">Action Accuracy · HPSv3 Quality</p>
+</article>
+</div>
+<div class="benchmark-horizons">
+<div><h3>Consistency across horizons</h3><p>Single Loop, Repeated Loop and Regular</p></div>
+<div class="horizons" aria-label="Evaluation lengths"><span><b>125</b>Short · frames</span><span><b>253</b>Medium · frames</span><span><b>381</b>Long · frames</span></div>
+</div>
+<p class="benchmark-protocol">Models share initial images, captions, action programs and sampling seeds. Results are reported separately by task and horizon.</p>
+<div class="benchmark-data">
+<div><h3>CohereData</h3><p>CohereData provides the accompanying image–text conditions, subject masks and structured action programs for training and evaluation.</p></div>
+<a class="button secondary release-pending" role="link" aria-disabled="true" data-resource="dataset"><span class="resource-label"><img class="resource-icon huggingface-icon" src="assets/icons/huggingface.svg" alt="" width="21" height="21" aria-hidden="true"><span>CohereData</span></span><small>Coming soon</small></a>
+<details><summary>Explore CohereData preparation</summary><button class="figure-button" data-lightbox="assets/images/data.svg" data-title="CohereData overview"><img src="assets/images/data.svg" alt="CohereData preparation and action program overview" loading="lazy"></button><a class="download-link" href="assets/documents/coheredata-overview.pdf" target="_blank" rel="noopener">Open original vector PDF</a></details>
+</div>
+</div>
+</section>
+
+<section class="results wrap" id="results"><div class="section-heading"><div><div class="eyebrow">Evidence across horizons</div><h2>More consistent<br><em>exploration and return.</em></h2></div><p>Comparisons across short, medium, and long horizons. <br>Select a horizon to inspect the results.</p></div>
+<div class="result-toolbar"><div class="segmented" id="result-lengths" role="group" aria-label="Evaluation horizon"><button data-length="125" aria-pressed="false">125 frames</button><button data-length="253" aria-pressed="false">253 frames</button><button data-length="381" aria-pressed="true">381 frames</button></div><label class="select-shell light"><span class="sr-only">Result benchmark</span><select id="result-kind"><option value="coherebench">CohereBench</option><option value="vbench">VBench</option><option value="cross">Cross-action · 125 frames</option></select></label></div>
+<div class="result-highlights" id="result-highlights"></div>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Benchmark result table"><table id="result-table"></table></div><p class="result-note" id="result-note"></p>
+</section>
+
+<section class="resources" id="citation"><div class="wrap resource-grid"><div><div class="eyebrow">Build on CohereWorld</div><h2>A world worth<br><em>coming back to.</em></h2><p>Paper, code and CohereData releases are coming soon.</p><div class="resource-actions"><a class="button secondary release-pending" role="link" aria-disabled="true" data-resource="paper"><span class="resource-label"><img class="resource-icon arxiv-icon" src="assets/icons/arxiv.svg" alt="" width="18" height="18" aria-hidden="true"><span>Paper</span></span><small>Coming soon</small></a><a class="button secondary release-pending" role="link" aria-disabled="true" data-resource="github"><span class="resource-label"><img class="resource-icon github-icon" src="assets/icons/github.svg" alt="" width="18" height="18" aria-hidden="true"><span>Code</span></span><small>Coming soon</small></a><a class="button secondary release-pending" role="link" aria-disabled="true" data-resource="dataset"><span class="resource-label"><img class="resource-icon huggingface-icon" src="assets/icons/huggingface.svg" alt="" width="21" height="21" aria-hidden="true"><span>CohereData</span></span><small>Coming soon</small></a><a class="button secondary contact-link" href="mailto:xiao-jy24@mails.tsinghua.edu.cn" title="xiao-jy24@mails.tsinghua.edu.cn" aria-label="Contact Junyuan Xiao: xiao-jy24@mails.tsinghua.edu.cn"><svg class="contact-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>Contact</a></div></div><div class="citation-box"><div><h3>Citation</h3><button id="copy-citation" class="subtle-button" disabled aria-disabled="true">Copy BibTeX</button></div><p id="citation-status" class="citation-pending"><strong>Coming soon</strong><span>BibTeX will be available with the arXiv release.</span></p><pre id="bibtex" hidden></pre></div></div></section>
+</main>
+<footer class="wrap"><a class="footer-brand" href="#top">CohereWorld</a><p>Spatial & long-horizon consistency in interactive world models</p><a href="assets/data/media-provenance.json" target="_blank" rel="noopener">Media provenance</a></footer>
+<dialog id="lightbox"><form method="dialog"><button class="close-dialog" aria-label="Close enlarged figure">×</button></form><h2 id="lightbox-title"></h2><img id="lightbox-image" alt=""></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<noscript><p class="wrap">Enable JavaScript for synchronized playback and interactive results. Paper, code, dataset, and citation links will be added when available.</p></noscript>
+</body></html>

@@ -1,0 +1,23 @@
+[
+  {
+    "file": "github.svg",
+    "source_url": "https://raw.githubusercontent.com/primer/octicons/main/icons/mark-github-16.svg",
+    "sha256": "7421820090b50ac79d7c2bf7c951a433d7098a8a9c474809207bdd45f62d9d46",
+    "bytes": 822,
+    "viewBox": "0 0 16 16"
+  },
+  {
+    "file": "huggingface.svg",
+    "source_url": "https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg?download=true",
+    "sha256": "942cad1ccda905ac5a659dfd2d78b344fccfb84a8a3ac3721e08f488205638a0",
+    "bytes": 35286,
+    "viewBox": "0 0 256 256"
+  },
+  {
+    "file": "arxiv.svg",
+    "source_url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/arxiv.svg",
+    "sha256": "79427b6fc11e06b5a3a2c70f31dbf536cf442fb1175d7f2573ff765f76f27930",
+    "bytes": 1087,
+    "viewBox": "0 0 24 24"
+  }
+]

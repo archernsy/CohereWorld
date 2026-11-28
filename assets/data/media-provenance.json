@@ -1,0 +1,1512 @@
+[
+  {
+    "file": "assets/videos/woodland-G13.mp4",
+    "source_sha256": "c2801122226375a2bc61ea578c4115a644aef0dcc7e762be8774f5d226846dd9",
+    "output_sha256": "c2801122226375a2bc61ea578c4115a644aef0dcc7e762be8774f5d226846dd9",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/woodland-G10.mp4",
+    "source_sha256": "7fab3a2923646c37aa3f2b313b9237bf1e4124b9d4f5e195916d90b93d9fb1eb",
+    "output_sha256": "7fab3a2923646c37aa3f2b313b9237bf1e4124b9d4f5e195916d90b93d9fb1eb",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/woodland-G1.mp4",
+    "source_sha256": "e293cb2b423a918b09f1d441d343c2d824c5ab0fcd60e3332fc1cbd724e37ae7",
+    "output_sha256": "e293cb2b423a918b09f1d441d343c2d824c5ab0fcd60e3332fc1cbd724e37ae7",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/woodland-LBV2_FAST.mp4",
+    "source_sha256": "a1df2e524eeda74d3246a9a976690e8112e68cc37422bfe836ba320603cdb4a7",
+    "output_sha256": "a1df2e524eeda74d3246a9a976690e8112e68cc37422bfe836ba320603cdb4a7",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/office-G13.mp4",
+    "source_sha256": "cd16f7b6b0fb265649fe8e23b50f9556f7776d80a4b2a3cf6476647b96305b1b",
+    "output_sha256": "cd16f7b6b0fb265649fe8e23b50f9556f7776d80a4b2a3cf6476647b96305b1b",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/office-G10.mp4",
+    "source_sha256": "57b531ae49f825a9235b5b6d69c005d5a39487f7768d2f4be22a85df7d92d816",
+    "output_sha256": "57b531ae49f825a9235b5b6d69c005d5a39487f7768d2f4be22a85df7d92d816",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/office-G1.mp4",
+    "source_sha256": "7a7aed11fe89dd9f04670ea65fac6d221db1ced822a4253dfcaa3dfeedfabc88",
+    "output_sha256": "7a7aed11fe89dd9f04670ea65fac6d221db1ced822a4253dfcaa3dfeedfabc88",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/office-LBV2_FAST.mp4",
+    "source_sha256": "0152879f47343149f61068ffb2af1550671b1656e886f1f4c63140bbd7a05f63",
+    "output_sha256": "0152879f47343149f61068ffb2af1550671b1656e886f1f4c63140bbd7a05f63",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/court-G13.mp4",
+    "source_sha256": "616d70a01a1b8613c7aa1d112bfca2c509e250ccd92b4f2353f0b0d0e5ca25a4",
+    "output_sha256": "616d70a01a1b8613c7aa1d112bfca2c509e250ccd92b4f2353f0b0d0e5ca25a4",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/court-G10.mp4",
+    "source_sha256": "7f54bd4a627a8efbde588910655201f18c5a23bd0cfbc72832c9cb09d1b7e8cf",
+    "output_sha256": "7f54bd4a627a8efbde588910655201f18c5a23bd0cfbc72832c9cb09d1b7e8cf",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/court-G1.mp4",
+    "source_sha256": "6a82457e690763b8e823cdd20c31f8d03cc074cbd2881c42303c592fa590d474",
+    "output_sha256": "6a82457e690763b8e823cdd20c31f8d03cc074cbd2881c42303c592fa590d474",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/court-LBV2_FAST.mp4",
+    "source_sha256": "ff8aacf17652100ab2486e8d8b843db121a75607721bb2fe9d3fb67027c472a9",
+    "output_sha256": "ff8aacf17652100ab2486e8d8b843db121a75607721bb2fe9d3fb67027c472a9",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/living-G13.mp4",
+    "source_sha256": "e4232868d76cee9db1bed543cf67c07f0673851bb29424b37d9154b3b8aacb6d",
+    "output_sha256": "e4232868d76cee9db1bed543cf67c07f0673851bb29424b37d9154b3b8aacb6d",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/living-G10.mp4",
+    "source_sha256": "ed74b957d59ce9b0626f4f703c9176d61d2760a937421ad0711d8f588a9a50c8",
+    "output_sha256": "ed74b957d59ce9b0626f4f703c9176d61d2760a937421ad0711d8f588a9a50c8",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/living-G1.mp4",
+    "source_sha256": "4a5f4e5f78debe7460ed71000aba89aa2e74672af464c22a26799b05b867925c",
+    "output_sha256": "4a5f4e5f78debe7460ed71000aba89aa2e74672af464c22a26799b05b867925c",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/living-LBV2_FAST.mp4",
+    "source_sha256": "09a629d5e27ea8b5aa0e947f3504a78337073cd902da7f0c4356a26bcb032024",
+    "output_sha256": "09a629d5e27ea8b5aa0e947f3504a78337073cd902da7f0c4356a26bcb032024",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-A.png",
+    "source_sha256": "d3482afdcaaefcc7262e0ef8fc8d206a33233164acbade434e2f723cfe25c8fc",
+    "output_sha256": "d3482afdcaaefcc7262e0ef8fc8d206a33233164acbade434e2f723cfe25c8fc",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-B.png",
+    "source_sha256": "e2b5e17e213d8b95ab7c4ef9d2c3e3c2fb8d447020674b0da16328a073564818",
+    "output_sha256": "e2b5e17e213d8b95ab7c4ef9d2c3e3c2fb8d447020674b0da16328a073564818",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-anchor.png",
+    "source_sha256": "b849dc22d2942e164071f3b90ff6488d5db915d9625b49845619a9e6a92d647e",
+    "output_sha256": "b849dc22d2942e164071f3b90ff6488d5db915d9625b49845619a9e6a92d647e",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-A_processed.png",
+    "source_sha256": "06abfb882e4444034e45a37c9131bef5b9c0e6dc8a37e196a23bb7cc14cd2970",
+    "output_sha256": "06abfb882e4444034e45a37c9131bef5b9c0e6dc8a37e196a23bb7cc14cd2970",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-B_processed.png",
+    "source_sha256": "4f3d9ab5ff8e031ce3124b62adcd785354478781a59eac6f7ea5474729c3f4bb",
+    "output_sha256": "4f3d9ab5ff8e031ce3124b62adcd785354478781a59eac6f7ea5474729c3f4bb",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-anchor_processed.png",
+    "source_sha256": "74a61a070e74ad6c93b6f7004049eac7a8a935dd9b8371bc5566a3127d2a5079",
+    "output_sha256": "74a61a070e74ad6c93b6f7004049eac7a8a935dd9b8371bc5566a3127d2a5079",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-warp_ab.png",
+    "source_sha256": "414c695c1e1252fe77326247f02ab0fd6c41a0dac65dc8d036aa5f4d054f1137",
+    "output_sha256": "414c695c1e1252fe77326247f02ab0fd6c41a0dac65dc8d036aa5f4d054f1137",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-mask_ab.png",
+    "source_sha256": "15521286dbe3dee95fc97e52343248d9712d124b6b7d1364ba4587090517fee5",
+    "output_sha256": "15521286dbe3dee95fc97e52343248d9712d124b6b7d1364ba4587090517fee5",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-semantic_ab.png",
+    "source_sha256": "aeae0ed80beaa618e390e9d6d1c233e9d10c8a5439c02b298a893f6d10642c1e",
+    "output_sha256": "aeae0ed80beaa618e390e9d6d1c233e9d10c8a5439c02b298a893f6d10642c1e",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-depth_error_ab.png",
+    "source_sha256": "dceceac2945313b29f700bac61566ee99b13e9a555a07773387771ce14dd6bea",
+    "output_sha256": "dceceac2945313b29f700bac61566ee99b13e9a555a07773387771ce14dd6bea",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-warp_bh.png",
+    "source_sha256": "cc0235364a0bd29c5c3c60d2705abb1117e072e094f1c326276f71f66bac0105",
+    "output_sha256": "cc0235364a0bd29c5c3c60d2705abb1117e072e094f1c326276f71f66bac0105",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-mask_bh.png",
+    "source_sha256": "71fa43f969a90613200dbf34da20e8e95866a9b17e30e7da9b47b4b9d954d58c",
+    "output_sha256": "71fa43f969a90613200dbf34da20e8e95866a9b17e30e7da9b47b4b9d954d58c",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/4-edge_bh.png",
+    "source_sha256": "ec8e2a8686df80ad696877123d16e0434bcbe0f0b18b3d3ad560c5788d5def9c",
+    "output_sha256": "ec8e2a8686df80ad696877123d16e0434bcbe0f0b18b3d3ad560c5788d5def9c",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-A.png",
+    "source_sha256": "30dd32a206181624f15253802af49f5c410d9aa9a5415e17548a1963b24ca00d",
+    "output_sha256": "30dd32a206181624f15253802af49f5c410d9aa9a5415e17548a1963b24ca00d",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-B.png",
+    "source_sha256": "379861afe80c7435125efd3154889741cbbb3ff98b3e52ca4075c72d4eda5d67",
+    "output_sha256": "379861afe80c7435125efd3154889741cbbb3ff98b3e52ca4075c72d4eda5d67",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-anchor.png",
+    "source_sha256": "b849dc22d2942e164071f3b90ff6488d5db915d9625b49845619a9e6a92d647e",
+    "output_sha256": "b849dc22d2942e164071f3b90ff6488d5db915d9625b49845619a9e6a92d647e",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-A_processed.png",
+    "source_sha256": "5c83864a1de3f162c6c69285cc95af057c51d2fc4343c94f00209fcc09145deb",
+    "output_sha256": "5c83864a1de3f162c6c69285cc95af057c51d2fc4343c94f00209fcc09145deb",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-B_processed.png",
+    "source_sha256": "58c26e6991c89026a1e1ab1b1c776ae27d296896b154d9aa45952d08d53f6574",
+    "output_sha256": "58c26e6991c89026a1e1ab1b1c776ae27d296896b154d9aa45952d08d53f6574",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-anchor_processed.png",
+    "source_sha256": "74a61a070e74ad6c93b6f7004049eac7a8a935dd9b8371bc5566a3127d2a5079",
+    "output_sha256": "74a61a070e74ad6c93b6f7004049eac7a8a935dd9b8371bc5566a3127d2a5079",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-warp_ab.png",
+    "source_sha256": "68ae98d03675c55ae15f4454facee8e52cbcc6fb83853795a4dfb0258e6358b1",
+    "output_sha256": "68ae98d03675c55ae15f4454facee8e52cbcc6fb83853795a4dfb0258e6358b1",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-mask_ab.png",
+    "source_sha256": "71af7b201d151a06cf449d62fb4b017ab44684edf2fd6bee9366c716f37a527c",
+    "output_sha256": "71af7b201d151a06cf449d62fb4b017ab44684edf2fd6bee9366c716f37a527c",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-semantic_ab.png",
+    "source_sha256": "bfddd7496cd42df1b2549901a41e84d6924734f969f33800e7dd37f402d8e104",
+    "output_sha256": "bfddd7496cd42df1b2549901a41e84d6924734f969f33800e7dd37f402d8e104",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-depth_error_ab.png",
+    "source_sha256": "7e04a940ae2b4e0fa5604b76a0adf0c50ca516a1246f88e1456c57e3888c3e29",
+    "output_sha256": "7e04a940ae2b4e0fa5604b76a0adf0c50ca516a1246f88e1456c57e3888c3e29",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-warp_bh.png",
+    "source_sha256": "9e9123c65c0c2db8fa9812065f4489566e517e57cddac52d1d779c75639ca0c4",
+    "output_sha256": "9e9123c65c0c2db8fa9812065f4489566e517e57cddac52d1d779c75639ca0c4",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-mask_bh.png",
+    "source_sha256": "8e02047af20422e8700adb31a51d12997b4680deddbc2ee05750c3e836ef54ec",
+    "output_sha256": "8e02047af20422e8700adb31a51d12997b4680deddbc2ee05750c3e836ef54ec",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/cross/8-edge_bh.png",
+    "source_sha256": "6354eef139f7e2072f7439aafe381d973e57bc4117a12dc5585fde8d7f00151f",
+    "output_sha256": "6354eef139f7e2072f7439aafe381d973e57bc4117a12dc5585fde8d7f00151f",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/park-G10.mp4",
+    "source_sha256": "f4fd10bc4492866cb8014568d53327da9075092a9f71b5762de6e921ca25d15b",
+    "output_sha256": "f4fd10bc4492866cb8014568d53327da9075092a9f71b5762de6e921ca25d15b",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/park-G13.mp4",
+    "source_sha256": "088eaf04c319a3a6c1656947477455eaa7c10e73f310b1ac6fa88f8e82adb214",
+    "output_sha256": "088eaf04c319a3a6c1656947477455eaa7c10e73f310b1ac6fa88f8e82adb214",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/park-G1.mp4",
+    "source_sha256": "acb51358e43be6ca3e5d705a44f9e962f28436a6ae3f9716d07f48532a9f9114",
+    "output_sha256": "acb51358e43be6ca3e5d705a44f9e962f28436a6ae3f9716d07f48532a9f9114",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/park-LBV2_FAST.mp4",
+    "source_sha256": "1b161d9dad6725548bef49d798171140b65b4e5f07f3c7d294bc599a8e658d35",
+    "output_sha256": "1b161d9dad6725548bef49d798171140b65b4e5f07f3c7d294bc599a8e658d35",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/waterfront-G10.mp4",
+    "source_sha256": "a018585e09ea93ea5f4833d634719e743f658026dae10a8c3baae7bcd995751f",
+    "output_sha256": "a018585e09ea93ea5f4833d634719e743f658026dae10a8c3baae7bcd995751f",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/waterfront-G13.mp4",
+    "source_sha256": "af53d3a0d517f4627257b808805dccce07f7a2b7f5c6d96b0c906c9004016353",
+    "output_sha256": "af53d3a0d517f4627257b808805dccce07f7a2b7f5c6d96b0c906c9004016353",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/waterfront-G1.mp4",
+    "source_sha256": "174b2e9590360b02a34fa6eadfea561b12b17c8352bfe54720abf4e9a66b9e42",
+    "output_sha256": "174b2e9590360b02a34fa6eadfea561b12b17c8352bfe54720abf4e9a66b9e42",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/waterfront-LBV2_FAST.mp4",
+    "source_sha256": "ac056b1edfbfe1fff86270e05fe21f1fe91bf91dd425f76c50eb0aed95c3a861",
+    "output_sha256": "ac056b1edfbfe1fff86270e05fe21f1fe91bf91dd425f76c50eb0aed95c3a861",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/shoreline-G10.mp4",
+    "source_sha256": "1bb43663e9eaa12bdde9b21949576fb80685af2dc38d0f7e87338631ea5c1091",
+    "output_sha256": "1bb43663e9eaa12bdde9b21949576fb80685af2dc38d0f7e87338631ea5c1091",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/shoreline-G13.mp4",
+    "source_sha256": "9e86eb792fc8d93c9f3241c82a78a8caab6f49f0b79ca05dea47e9ce19d943a1",
+    "output_sha256": "9e86eb792fc8d93c9f3241c82a78a8caab6f49f0b79ca05dea47e9ce19d943a1",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/shoreline-G1.mp4",
+    "source_sha256": "fadd0d1e8d5c37fa5874dff7746c1b31e8c08177c291c30e11aec41937e10070",
+    "output_sha256": "fadd0d1e8d5c37fa5874dff7746c1b31e8c08177c291c30e11aec41937e10070",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/shoreline-LBV2_FAST.mp4",
+    "source_sha256": "39d18f6f27ca0996dce336a52aecaf482eadb534d4ca3d2cd11ea3cd36653f4d",
+    "output_sha256": "39d18f6f27ca0996dce336a52aecaf482eadb534d4ca3d2cd11ea3cd36653f4d",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/stairwell-G10.mp4",
+    "source_sha256": "c24b3834eccafe9ff3f9511dc4aa96885f25f3d714026594ff280ebe1fd97a2f",
+    "output_sha256": "c24b3834eccafe9ff3f9511dc4aa96885f25f3d714026594ff280ebe1fd97a2f",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/stairwell-G13.mp4",
+    "source_sha256": "ba176f5647b7755ef7718eb3d0fd856b7e27a71458ba4594121e9c89f6956e35",
+    "output_sha256": "ba176f5647b7755ef7718eb3d0fd856b7e27a71458ba4594121e9c89f6956e35",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/stairwell-LBV2_FAST.mp4",
+    "source_sha256": "1544efc3b4d6d08fb609fc07082b9f2f4ae5ec6caf696739d16b7961b3bc3e9d",
+    "output_sha256": "1544efc3b4d6d08fb609fc07082b9f2f4ae5ec6caf696739d16b7961b3bc3e9d",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/videos/stairwell-G1.mp4",
+    "source_sha256": "550174dae395954fad61ef6e8268e7de205af41001edeb341fba460f9a9cd890",
+    "output_sha256": "550174dae395954fad61ef6e8268e7de205af41001edeb341fba460f9a9cd890",
+    "operation": "byte-identical copy"
+  },
+  {
+    "file": "assets/images/living-G13/f001.png",
+    "source_sha256": "e4232868d76cee9db1bed543cf67c07f0673851bb29424b37d9154b3b8aacb6d",
+    "frame_zero_based": 0,
+    "output_sha256": "2ba17f816da6aff10eea4dbf83c17d90f37c9f7c3db0d391865d85daa50b5dac",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G13/f093.png",
+    "source_sha256": "e4232868d76cee9db1bed543cf67c07f0673851bb29424b37d9154b3b8aacb6d",
+    "frame_zero_based": 92,
+    "output_sha256": "2170e60e4887e6aff0ff07058a8078e73e6f790c3f91446c68e74a0602b2a573",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G13/f189.png",
+    "source_sha256": "e4232868d76cee9db1bed543cf67c07f0673851bb29424b37d9154b3b8aacb6d",
+    "frame_zero_based": 188,
+    "output_sha256": "d191ac0285fe161f1991e75a7c2e87b7b253ec37d2feea3395be888a09cb7406",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G13/f285.png",
+    "source_sha256": "e4232868d76cee9db1bed543cf67c07f0673851bb29424b37d9154b3b8aacb6d",
+    "frame_zero_based": 284,
+    "output_sha256": "c297206dae647a2c2bf2343f5ea2e66dcae20088f642ffffc1657f7ffe8514af",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G13/f381.png",
+    "source_sha256": "e4232868d76cee9db1bed543cf67c07f0673851bb29424b37d9154b3b8aacb6d",
+    "frame_zero_based": 380,
+    "output_sha256": "3871ee8846426f8f6e79c48d4d0f70065ca7af0293f384b8cf400afbabfc12b6",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G10/f001.png",
+    "source_sha256": "ed74b957d59ce9b0626f4f703c9176d61d2760a937421ad0711d8f588a9a50c8",
+    "frame_zero_based": 0,
+    "output_sha256": "d3652708e6e8ae6ba187ee0216ae66c0bd0b3d70e807625aac263f8458cdd66e",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G10/f093.png",
+    "source_sha256": "ed74b957d59ce9b0626f4f703c9176d61d2760a937421ad0711d8f588a9a50c8",
+    "frame_zero_based": 92,
+    "output_sha256": "6d7826a9c35930000e128fba9a0bd7830bca0acb9648e6f65d09b5b0c72a2f6c",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G10/f189.png",
+    "source_sha256": "ed74b957d59ce9b0626f4f703c9176d61d2760a937421ad0711d8f588a9a50c8",
+    "frame_zero_based": 188,
+    "output_sha256": "fbd3a8e678d2695c0a6b6f6e13682c5407bdaf54eefd077fce53c217b382c4cd",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G10/f285.png",
+    "source_sha256": "ed74b957d59ce9b0626f4f703c9176d61d2760a937421ad0711d8f588a9a50c8",
+    "frame_zero_based": 284,
+    "output_sha256": "227185d15d717f75049ff6e131fda46f8e9ee01814919bbdb7a0c83ed3b39ba7",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G10/f381.png",
+    "source_sha256": "ed74b957d59ce9b0626f4f703c9176d61d2760a937421ad0711d8f588a9a50c8",
+    "frame_zero_based": 380,
+    "output_sha256": "f68c844d57268d09174794ab4ffd2c2658c0ced6004900bf7f085ec19f5a8484",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G1/f001.png",
+    "source_sha256": "4a5f4e5f78debe7460ed71000aba89aa2e74672af464c22a26799b05b867925c",
+    "frame_zero_based": 0,
+    "output_sha256": "fb8abf8a8edf866d436274cd1623932928f06d4dd086eee20da744c31c1cad0c",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G1/f093.png",
+    "source_sha256": "4a5f4e5f78debe7460ed71000aba89aa2e74672af464c22a26799b05b867925c",
+    "frame_zero_based": 92,
+    "output_sha256": "a98a83e85dc46124f9410d4dea017f78bd3412eb52c63d267937b165df38c081",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G1/f189.png",
+    "source_sha256": "4a5f4e5f78debe7460ed71000aba89aa2e74672af464c22a26799b05b867925c",
+    "frame_zero_based": 188,
+    "output_sha256": "3181199248440c709e38ff2b0ada1eebeb7a3d64a6ec4b5a76a62e73e6e14e36",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G1/f285.png",
+    "source_sha256": "4a5f4e5f78debe7460ed71000aba89aa2e74672af464c22a26799b05b867925c",
+    "frame_zero_based": 284,
+    "output_sha256": "414c41d63c3c784d494aa8cd6599fc6f4f84cd716fa2b0e2c6e74c001417d2fd",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-G1/f381.png",
+    "source_sha256": "4a5f4e5f78debe7460ed71000aba89aa2e74672af464c22a26799b05b867925c",
+    "frame_zero_based": 380,
+    "output_sha256": "f89fd16857e6d024f891a9f08b9e9f8e7f636bb011a6203989f22f0b91f0fa33",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-LBV2_FAST/f001.png",
+    "source_sha256": "09a629d5e27ea8b5aa0e947f3504a78337073cd902da7f0c4356a26bcb032024",
+    "frame_zero_based": 0,
+    "output_sha256": "6d86942c0d8f9a04de2b3c7e00a083409c24f1494cd4371f19c00c32d8d561fb",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-LBV2_FAST/f093.png",
+    "source_sha256": "09a629d5e27ea8b5aa0e947f3504a78337073cd902da7f0c4356a26bcb032024",
+    "frame_zero_based": 92,
+    "output_sha256": "bc6fbb5e892285e8e658d08b8033f58dc84714dc369926adaf65f1120e941886",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-LBV2_FAST/f189.png",
+    "source_sha256": "09a629d5e27ea8b5aa0e947f3504a78337073cd902da7f0c4356a26bcb032024",
+    "frame_zero_based": 188,
+    "output_sha256": "9ed47649ba8a660af2e5b238b37b1aa3102e0ccf781940d1b114bbc449acf0f9",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-LBV2_FAST/f285.png",
+    "source_sha256": "09a629d5e27ea8b5aa0e947f3504a78337073cd902da7f0c4356a26bcb032024",
+    "frame_zero_based": 284,
+    "output_sha256": "bf947eb1ff1129446f12736498b502c21545d9216c25a0b1db64ddf76bb3a3cd",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/living-LBV2_FAST/f381.png",
+    "source_sha256": "09a629d5e27ea8b5aa0e947f3504a78337073cd902da7f0c4356a26bcb032024",
+    "frame_zero_based": 380,
+    "output_sha256": "a14b09eb9cb708ad001e94078419d1d3835c7ff94b3ad47fda106b3286afd173",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G13/f001.png",
+    "source_sha256": "c2801122226375a2bc61ea578c4115a644aef0dcc7e762be8774f5d226846dd9",
+    "frame_zero_based": 0,
+    "output_sha256": "04321b36c3b770c24d7f9c0a9978b650aebaf486055d73b7b760a92732e645cd",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G13/f093.png",
+    "source_sha256": "c2801122226375a2bc61ea578c4115a644aef0dcc7e762be8774f5d226846dd9",
+    "frame_zero_based": 92,
+    "output_sha256": "57b004d4d4c013c81ee3194b5633260e604f2a770fd4c2c688180fce13546d38",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G13/f189.png",
+    "source_sha256": "c2801122226375a2bc61ea578c4115a644aef0dcc7e762be8774f5d226846dd9",
+    "frame_zero_based": 188,
+    "output_sha256": "24c3ee75ca80953e83d33e63673ac15cf501bfd1900ac1c28c10fc45af101dec",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G13/f285.png",
+    "source_sha256": "c2801122226375a2bc61ea578c4115a644aef0dcc7e762be8774f5d226846dd9",
+    "frame_zero_based": 284,
+    "output_sha256": "587ddb31a3cf97fbe8811b2e67b56fc8fc8bfb6f580fac3ec0d553d8eded831c",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G13/f381.png",
+    "source_sha256": "c2801122226375a2bc61ea578c4115a644aef0dcc7e762be8774f5d226846dd9",
+    "frame_zero_based": 380,
+    "output_sha256": "0ab37f972d702b295c138f3a81aafa68d66e32a455ca780fc91bf05b379d4337",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G10/f001.png",
+    "source_sha256": "7fab3a2923646c37aa3f2b313b9237bf1e4124b9d4f5e195916d90b93d9fb1eb",
+    "frame_zero_based": 0,
+    "output_sha256": "6c23fc972479c27a57b155c57eb92a9d664c9003c866767d6daffc564db394c3",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G10/f093.png",
+    "source_sha256": "7fab3a2923646c37aa3f2b313b9237bf1e4124b9d4f5e195916d90b93d9fb1eb",
+    "frame_zero_based": 92,
+    "output_sha256": "eac6493f579831ce8b33a7e885abc4aa6bc23f0deb42c65781f776bb5f41b477",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G10/f189.png",
+    "source_sha256": "7fab3a2923646c37aa3f2b313b9237bf1e4124b9d4f5e195916d90b93d9fb1eb",
+    "frame_zero_based": 188,
+    "output_sha256": "34eed00d09f42bb70d59bd1b831d5e7354dd2b0357c20f2c5c9fd86ce7131be2",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G10/f285.png",
+    "source_sha256": "7fab3a2923646c37aa3f2b313b9237bf1e4124b9d4f5e195916d90b93d9fb1eb",
+    "frame_zero_based": 284,
+    "output_sha256": "f4c95a38d49d905b722c9857c775fbd0d2bc164b4f459d555821125e2add4cf0",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G10/f381.png",
+    "source_sha256": "7fab3a2923646c37aa3f2b313b9237bf1e4124b9d4f5e195916d90b93d9fb1eb",
+    "frame_zero_based": 380,
+    "output_sha256": "93092cb7cd6f9622b7bf971aad3ba19e4ba233be2dc6b910a762491511c1d6a7",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G1/f001.png",
+    "source_sha256": "e293cb2b423a918b09f1d441d343c2d824c5ab0fcd60e3332fc1cbd724e37ae7",
+    "frame_zero_based": 0,
+    "output_sha256": "2a65228981b4dc630e2ceec0b33b220f0574fe80a43aaf4d65cb9f258cd52056",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G1/f093.png",
+    "source_sha256": "e293cb2b423a918b09f1d441d343c2d824c5ab0fcd60e3332fc1cbd724e37ae7",
+    "frame_zero_based": 92,
+    "output_sha256": "3c38c0493384501a96b7b385e5f5c4888681faf281217e86548f7fd4f20abc46",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G1/f189.png",
+    "source_sha256": "e293cb2b423a918b09f1d441d343c2d824c5ab0fcd60e3332fc1cbd724e37ae7",
+    "frame_zero_based": 188,
+    "output_sha256": "24b858ac35fafe61aca0a20b0934212a358fb9a1801cbf1537ba5842af7ce30a",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G1/f285.png",
+    "source_sha256": "e293cb2b423a918b09f1d441d343c2d824c5ab0fcd60e3332fc1cbd724e37ae7",
+    "frame_zero_based": 284,
+    "output_sha256": "a84c251600db86133107bb26ad957d47965b2eeef77d9fc4ad63a1c72b720071",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-G1/f381.png",
+    "source_sha256": "e293cb2b423a918b09f1d441d343c2d824c5ab0fcd60e3332fc1cbd724e37ae7",
+    "frame_zero_based": 380,
+    "output_sha256": "670673d2fb867dfb53578da88cd6c449c94050738fcc473117e6dc38194bc37a",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-LBV2_FAST/f001.png",
+    "source_sha256": "a1df2e524eeda74d3246a9a976690e8112e68cc37422bfe836ba320603cdb4a7",
+    "frame_zero_based": 0,
+    "output_sha256": "2e610c125aa9cb2ceac23fada747b87ef73ec50e416def1ca8981f56614958b1",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-LBV2_FAST/f093.png",
+    "source_sha256": "a1df2e524eeda74d3246a9a976690e8112e68cc37422bfe836ba320603cdb4a7",
+    "frame_zero_based": 92,
+    "output_sha256": "c4d452bf28d3ce2c235c53358b2385bbc76f1c79f439872198fd44faf6e7ce11",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-LBV2_FAST/f189.png",
+    "source_sha256": "a1df2e524eeda74d3246a9a976690e8112e68cc37422bfe836ba320603cdb4a7",
+    "frame_zero_based": 188,
+    "output_sha256": "3f2a60e7ed41d4c06eb08bbb9f048fb418c8277723f0d86a187d894a374600d5",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-LBV2_FAST/f285.png",
+    "source_sha256": "a1df2e524eeda74d3246a9a976690e8112e68cc37422bfe836ba320603cdb4a7",
+    "frame_zero_based": 284,
+    "output_sha256": "2dfbde21950e43fb890b4eb19bfd819d886569c7cc178097655f5764352a6353",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/woodland-LBV2_FAST/f381.png",
+    "source_sha256": "a1df2e524eeda74d3246a9a976690e8112e68cc37422bfe836ba320603cdb4a7",
+    "frame_zero_based": 380,
+    "output_sha256": "b8eca2e2900105cde3b5b8d32420c0579b251530bc70db6db6101262c24841aa",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G10/f001.png",
+    "source_sha256": "f4fd10bc4492866cb8014568d53327da9075092a9f71b5762de6e921ca25d15b",
+    "frame_zero_based": 0,
+    "output_sha256": "d8ad2326bc3ac55381121df881e55fe653444b811e7aaeeb4bb6e1e0d64d2c63",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G10/f061.png",
+    "source_sha256": "f4fd10bc4492866cb8014568d53327da9075092a9f71b5762de6e921ca25d15b",
+    "frame_zero_based": 60,
+    "output_sha256": "aa274f05ffe8a35dfa55e7fce87f00127c7d9562ce23fb65660956c5c4eec82b",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G10/f125.png",
+    "source_sha256": "f4fd10bc4492866cb8014568d53327da9075092a9f71b5762de6e921ca25d15b",
+    "frame_zero_based": 124,
+    "output_sha256": "12e8873c8332b6666fe3719080e675b4813720c72835f58606e56a74ad82797b",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G10/f189.png",
+    "source_sha256": "f4fd10bc4492866cb8014568d53327da9075092a9f71b5762de6e921ca25d15b",
+    "frame_zero_based": 188,
+    "output_sha256": "0a7af7be28d3fe87d72977541a3262658d09f7529f0f7a0027cea404ce937969",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G10/f253.png",
+    "source_sha256": "f4fd10bc4492866cb8014568d53327da9075092a9f71b5762de6e921ca25d15b",
+    "frame_zero_based": 252,
+    "output_sha256": "5b945365ece69fd728e1777113dec4e7c1a85b108dad6b14b7924ffb376b4c25",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G13/f001.png",
+    "source_sha256": "088eaf04c319a3a6c1656947477455eaa7c10e73f310b1ac6fa88f8e82adb214",
+    "frame_zero_based": 0,
+    "output_sha256": "a49cc573f1034d9e436c7cad7da5169c32a612a5b3c1ac0dc658a4c5e9c10e31",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G13/f061.png",
+    "source_sha256": "088eaf04c319a3a6c1656947477455eaa7c10e73f310b1ac6fa88f8e82adb214",
+    "frame_zero_based": 60,
+    "output_sha256": "6543d20737f4345b7ad080b6fc85f85f7b16e51cffc4a1205794d5767b6fee4e",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G13/f125.png",
+    "source_sha256": "088eaf04c319a3a6c1656947477455eaa7c10e73f310b1ac6fa88f8e82adb214",
+    "frame_zero_based": 124,
+    "output_sha256": "e9ee9f5cdf7479edd1ebee5b6536f882a2a2903c14afe73b86407fcb4e8c60e3",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G13/f189.png",
+    "source_sha256": "088eaf04c319a3a6c1656947477455eaa7c10e73f310b1ac6fa88f8e82adb214",
+    "frame_zero_based": 188,
+    "output_sha256": "eb42db2d246daad8c5419f25be61e105fcf6f95c12606a1e048d125a015cb750",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G13/f253.png",
+    "source_sha256": "088eaf04c319a3a6c1656947477455eaa7c10e73f310b1ac6fa88f8e82adb214",
+    "frame_zero_based": 252,
+    "output_sha256": "368c5c2beca51de52f55c825abb35a69f9082c80e054d3294facc639f87756c3",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G1/f001.png",
+    "source_sha256": "acb51358e43be6ca3e5d705a44f9e962f28436a6ae3f9716d07f48532a9f9114",
+    "frame_zero_based": 0,
+    "output_sha256": "3b65b9cc7db62a6bbec84ab5c5fbcc106d087743643c7fa02298af08b4b6624a",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G1/f061.png",
+    "source_sha256": "acb51358e43be6ca3e5d705a44f9e962f28436a6ae3f9716d07f48532a9f9114",
+    "frame_zero_based": 60,
+    "output_sha256": "9100207582765ed06741f704d717ad64e0e332e84eb92f28131426a75d0f33c4",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G1/f125.png",
+    "source_sha256": "acb51358e43be6ca3e5d705a44f9e962f28436a6ae3f9716d07f48532a9f9114",
+    "frame_zero_based": 124,
+    "output_sha256": "47895785050ef852f43bc0bce36eba8199eeecfb033846eb79d12e701b83fce9",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G1/f189.png",
+    "source_sha256": "acb51358e43be6ca3e5d705a44f9e962f28436a6ae3f9716d07f48532a9f9114",
+    "frame_zero_based": 188,
+    "output_sha256": "7151c64a4e366a94d7308299a7ddc9dfaa70bcdcad37f10414284a89176f93d1",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-G1/f253.png",
+    "source_sha256": "acb51358e43be6ca3e5d705a44f9e962f28436a6ae3f9716d07f48532a9f9114",
+    "frame_zero_based": 252,
+    "output_sha256": "5dd7489688c0e958b2871df37cbee3cb2b823941772b08e4365c7e10263e7152",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-LBV2_FAST/f001.png",
+    "source_sha256": "1b161d9dad6725548bef49d798171140b65b4e5f07f3c7d294bc599a8e658d35",
+    "frame_zero_based": 0,
+    "output_sha256": "884b19717a2ef10ef89dfc4d7c654a2ade287c0ec57bd571156d009aab22202f",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-LBV2_FAST/f061.png",
+    "source_sha256": "1b161d9dad6725548bef49d798171140b65b4e5f07f3c7d294bc599a8e658d35",
+    "frame_zero_based": 60,
+    "output_sha256": "a5e28a07d9109efc8163e45932f6591e994254d9a9920ab83667c73448b8a393",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-LBV2_FAST/f125.png",
+    "source_sha256": "1b161d9dad6725548bef49d798171140b65b4e5f07f3c7d294bc599a8e658d35",
+    "frame_zero_based": 124,
+    "output_sha256": "1f78c86ff7ef8ff40058ef142128f7b790729d46b2a7ab9a66bf4121cc2477c2",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-LBV2_FAST/f189.png",
+    "source_sha256": "1b161d9dad6725548bef49d798171140b65b4e5f07f3c7d294bc599a8e658d35",
+    "frame_zero_based": 188,
+    "output_sha256": "237390dff0aea51c40bb81ed08b8fa2d3d0ddeb68ebcc14417ee1a7899d0a26a",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/park-LBV2_FAST/f253.png",
+    "source_sha256": "1b161d9dad6725548bef49d798171140b65b4e5f07f3c7d294bc599a8e658d35",
+    "frame_zero_based": 252,
+    "output_sha256": "ba31e0b2cae0da1c1aa31d0fa581fab02558f639c6c5de57d322bad9b374478d",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G13/f001.png",
+    "source_sha256": "616d70a01a1b8613c7aa1d112bfca2c509e250ccd92b4f2353f0b0d0e5ca25a4",
+    "frame_zero_based": 0,
+    "output_sha256": "380abd586f0667d3b30d56959b3fda5893d520de10784a2fcf8ed1f3cd7aa6cb",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G13/f065.png",
+    "source_sha256": "616d70a01a1b8613c7aa1d112bfca2c509e250ccd92b4f2353f0b0d0e5ca25a4",
+    "frame_zero_based": 64,
+    "output_sha256": "00167dae2238774d6b456c873073edfdeea79d53fe07e2c9694beae66363e9ad",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G13/f125.png",
+    "source_sha256": "616d70a01a1b8613c7aa1d112bfca2c509e250ccd92b4f2353f0b0d0e5ca25a4",
+    "frame_zero_based": 124,
+    "output_sha256": "3789a127c0c9d04cb81255b0213518fda5daa40a956dc33490881bd7f21113e7",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G13/f189.png",
+    "source_sha256": "616d70a01a1b8613c7aa1d112bfca2c509e250ccd92b4f2353f0b0d0e5ca25a4",
+    "frame_zero_based": 188,
+    "output_sha256": "fee23645b9052311313161f4e30ca7eafe6a70252b543e90739194cb877caec0",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G13/f253.png",
+    "source_sha256": "616d70a01a1b8613c7aa1d112bfca2c509e250ccd92b4f2353f0b0d0e5ca25a4",
+    "frame_zero_based": 252,
+    "output_sha256": "e19ea481eb27f59d4340e3e6f2981570843e306a46b280020db4765efee42aa4",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G10/f001.png",
+    "source_sha256": "7f54bd4a627a8efbde588910655201f18c5a23bd0cfbc72832c9cb09d1b7e8cf",
+    "frame_zero_based": 0,
+    "output_sha256": "f55f3adf125bdc00150d4ed17cd8d9d763c7e698d16130a12f84a19cd39a57a3",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G10/f065.png",
+    "source_sha256": "7f54bd4a627a8efbde588910655201f18c5a23bd0cfbc72832c9cb09d1b7e8cf",
+    "frame_zero_based": 64,
+    "output_sha256": "671513648f6d3780a22d04282e5d003f95402618344ca6fa1caea04dbb80b82a",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G10/f125.png",
+    "source_sha256": "7f54bd4a627a8efbde588910655201f18c5a23bd0cfbc72832c9cb09d1b7e8cf",
+    "frame_zero_based": 124,
+    "output_sha256": "f080531ce2170cabb233d7e7e8ad08c44088fc44bdc335bc03e64d8b8576fe16",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G10/f189.png",
+    "source_sha256": "7f54bd4a627a8efbde588910655201f18c5a23bd0cfbc72832c9cb09d1b7e8cf",
+    "frame_zero_based": 188,
+    "output_sha256": "b4cea88a836e6084b9ba588ff522a986d3e5d669536eef0e2169e2490012330a",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G10/f253.png",
+    "source_sha256": "7f54bd4a627a8efbde588910655201f18c5a23bd0cfbc72832c9cb09d1b7e8cf",
+    "frame_zero_based": 252,
+    "output_sha256": "c2e4fe441f3a74f89cf157e481a806fa699458ee8806e53f988767a4650ae19f",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G1/f001.png",
+    "source_sha256": "6a82457e690763b8e823cdd20c31f8d03cc074cbd2881c42303c592fa590d474",
+    "frame_zero_based": 0,
+    "output_sha256": "a99aa0f3a4daa737d09f3a9b2671c88548adc3281ab88f9a7d40390ee06859fb",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G1/f065.png",
+    "source_sha256": "6a82457e690763b8e823cdd20c31f8d03cc074cbd2881c42303c592fa590d474",
+    "frame_zero_based": 64,
+    "output_sha256": "32653398da9642fe0f51a56e57005b6b76da40498752e6090e8c1a9b70620bfe",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G1/f125.png",
+    "source_sha256": "6a82457e690763b8e823cdd20c31f8d03cc074cbd2881c42303c592fa590d474",
+    "frame_zero_based": 124,
+    "output_sha256": "506376a93c15eda82454f516554ee87837279928645a6959ef91c43f450a7d3a",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G1/f189.png",
+    "source_sha256": "6a82457e690763b8e823cdd20c31f8d03cc074cbd2881c42303c592fa590d474",
+    "frame_zero_based": 188,
+    "output_sha256": "c42cdc97932d663818f90000c78c9aa6975da39b8a5aaa8897f51136e6295dc7",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-G1/f253.png",
+    "source_sha256": "6a82457e690763b8e823cdd20c31f8d03cc074cbd2881c42303c592fa590d474",
+    "frame_zero_based": 252,
+    "output_sha256": "8ee95cdd03de4f333fc00e52d9828f82a77d49e758838f7e269c96663685a0aa",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-LBV2_FAST/f001.png",
+    "source_sha256": "ff8aacf17652100ab2486e8d8b843db121a75607721bb2fe9d3fb67027c472a9",
+    "frame_zero_based": 0,
+    "output_sha256": "fac54b8524014ba51cde5d5165e8515baeabe571cbd1e8d442c547a6634b127b",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-LBV2_FAST/f065.png",
+    "source_sha256": "ff8aacf17652100ab2486e8d8b843db121a75607721bb2fe9d3fb67027c472a9",
+    "frame_zero_based": 64,
+    "output_sha256": "728d5104c2a79457a373a938a9560edd4f1baba1ebffc4081e0c2ff5474dc60d",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-LBV2_FAST/f125.png",
+    "source_sha256": "ff8aacf17652100ab2486e8d8b843db121a75607721bb2fe9d3fb67027c472a9",
+    "frame_zero_based": 124,
+    "output_sha256": "83d5ece21967dd56cc8841a05d52c1544a786447148732c6721425845832d9a2",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-LBV2_FAST/f189.png",
+    "source_sha256": "ff8aacf17652100ab2486e8d8b843db121a75607721bb2fe9d3fb67027c472a9",
+    "frame_zero_based": 188,
+    "output_sha256": "3ab53347bc92d6eb819f0fdaef314d79309c7c4f8f15d34756df4d1eafa9d319",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/court-LBV2_FAST/f253.png",
+    "source_sha256": "ff8aacf17652100ab2486e8d8b843db121a75607721bb2fe9d3fb67027c472a9",
+    "frame_zero_based": 252,
+    "output_sha256": "cca64728deb5405a0c6b149591d77081371a25c096ce4e71e767e91fe0c4ed7b",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G13/f001.png",
+    "source_sha256": "cd16f7b6b0fb265649fe8e23b50f9556f7776d80a4b2a3cf6476647b96305b1b",
+    "frame_zero_based": 0,
+    "output_sha256": "f894b0c4826177e8aaefff4c58931ecc1016c6bff166e85faa3f14f392d87167",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G13/f097.png",
+    "source_sha256": "cd16f7b6b0fb265649fe8e23b50f9556f7776d80a4b2a3cf6476647b96305b1b",
+    "frame_zero_based": 96,
+    "output_sha256": "a7b0bcc76e98c5cea82f5c6f56702c5b16438bd43757086f3a628d1c281cfeef",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G13/f285.png",
+    "source_sha256": "cd16f7b6b0fb265649fe8e23b50f9556f7776d80a4b2a3cf6476647b96305b1b",
+    "frame_zero_based": 284,
+    "output_sha256": "cbd84898f5360a20a1e98db120bd4a3f0bd90cea5aa1c134d6f44ae2d64da6df",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G13/f381.png",
+    "source_sha256": "cd16f7b6b0fb265649fe8e23b50f9556f7776d80a4b2a3cf6476647b96305b1b",
+    "frame_zero_based": 380,
+    "output_sha256": "f7753899bdd7711f6bdee043c41235f642924813a6ed41456d582cd1a0d7f9fe",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G10/f001.png",
+    "source_sha256": "57b531ae49f825a9235b5b6d69c005d5a39487f7768d2f4be22a85df7d92d816",
+    "frame_zero_based": 0,
+    "output_sha256": "9f8751cbb9aa9c789918369becf871270a647febbd4c93639dac61051b56d45e",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G10/f097.png",
+    "source_sha256": "57b531ae49f825a9235b5b6d69c005d5a39487f7768d2f4be22a85df7d92d816",
+    "frame_zero_based": 96,
+    "output_sha256": "68a5aff39de49b619b6bf96e5dc2a3580f04013fe6fd7b63a232290d18572cc1",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G10/f285.png",
+    "source_sha256": "57b531ae49f825a9235b5b6d69c005d5a39487f7768d2f4be22a85df7d92d816",
+    "frame_zero_based": 284,
+    "output_sha256": "e7ba8487c833ccfa6f08c74710102a3085b5332589bc7cdad310403c5472a94a",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G10/f381.png",
+    "source_sha256": "57b531ae49f825a9235b5b6d69c005d5a39487f7768d2f4be22a85df7d92d816",
+    "frame_zero_based": 380,
+    "output_sha256": "917806eb5b4c5a0b58bc635443400463a9a96fc552a87129dc7d74a6b1301a0f",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G1/f001.png",
+    "source_sha256": "7a7aed11fe89dd9f04670ea65fac6d221db1ced822a4253dfcaa3dfeedfabc88",
+    "frame_zero_based": 0,
+    "output_sha256": "95fab9c0c666d6be2fa9891dc9bf26aa4ad803a53d5a57134bab3379d08f5531",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G1/f097.png",
+    "source_sha256": "7a7aed11fe89dd9f04670ea65fac6d221db1ced822a4253dfcaa3dfeedfabc88",
+    "frame_zero_based": 96,
+    "output_sha256": "317a87766f25f3879b2a0103b949018b486a28aa96ad30aa74d6de18f9a31a43",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G1/f285.png",
+    "source_sha256": "7a7aed11fe89dd9f04670ea65fac6d221db1ced822a4253dfcaa3dfeedfabc88",
+    "frame_zero_based": 284,
+    "output_sha256": "a5e43862cb5361d9b18a2a4922cbde2130c5c4bacb2b208afed6afc915606946",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-G1/f381.png",
+    "source_sha256": "7a7aed11fe89dd9f04670ea65fac6d221db1ced822a4253dfcaa3dfeedfabc88",
+    "frame_zero_based": 380,
+    "output_sha256": "552f5eb12a9a22b0472a64d9f4ebeea3dd0bc33ac3a15a42c88ee9853c57ec5d",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-LBV2_FAST/f001.png",
+    "source_sha256": "0152879f47343149f61068ffb2af1550671b1656e886f1f4c63140bbd7a05f63",
+    "frame_zero_based": 0,
+    "output_sha256": "ca438385512109f61a1732660dfd70aca1f4403ad7a147e56f86e2c2f32330b9",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-LBV2_FAST/f097.png",
+    "source_sha256": "0152879f47343149f61068ffb2af1550671b1656e886f1f4c63140bbd7a05f63",
+    "frame_zero_based": 96,
+    "output_sha256": "759a72ca290fdcff49d14e03c6758f214f46677858912cc9f966b71d3c1a783e",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-LBV2_FAST/f285.png",
+    "source_sha256": "0152879f47343149f61068ffb2af1550671b1656e886f1f4c63140bbd7a05f63",
+    "frame_zero_based": 284,
+    "output_sha256": "a9d81248c36ee4b1893653745e26a842f0851978b79aae7345a7c49fa988e452",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/office-LBV2_FAST/f381.png",
+    "source_sha256": "0152879f47343149f61068ffb2af1550671b1656e886f1f4c63140bbd7a05f63",
+    "frame_zero_based": 380,
+    "output_sha256": "241ec493bb1f4180b33a04eb27d87825fc02ea446c4c1c2414051fe551b4181b",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G10/f001.png",
+    "source_sha256": "1bb43663e9eaa12bdde9b21949576fb80685af2dc38d0f7e87338631ea5c1091",
+    "frame_zero_based": 0,
+    "output_sha256": "80d5119521dda06d52e00a1b3b937bde9e976bb49229033ddb3d482575beb7e7",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G10/f065.png",
+    "source_sha256": "1bb43663e9eaa12bdde9b21949576fb80685af2dc38d0f7e87338631ea5c1091",
+    "frame_zero_based": 64,
+    "output_sha256": "110eefbf02f5675fa89af129d102aeeef1d18fd7f3646888371b072200a2e51c",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G10/f125.png",
+    "source_sha256": "1bb43663e9eaa12bdde9b21949576fb80685af2dc38d0f7e87338631ea5c1091",
+    "frame_zero_based": 124,
+    "output_sha256": "6fe7370aebb729a6e6dcbd0db7109c4dce45267e0efd32425b9a0724afd32246",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G10/f189.png",
+    "source_sha256": "1bb43663e9eaa12bdde9b21949576fb80685af2dc38d0f7e87338631ea5c1091",
+    "frame_zero_based": 188,
+    "output_sha256": "e4d849a8200cc643dab7f5c565e695d7a539af2ded20b8bf5faba078ebd399fd",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G10/f253.png",
+    "source_sha256": "1bb43663e9eaa12bdde9b21949576fb80685af2dc38d0f7e87338631ea5c1091",
+    "frame_zero_based": 252,
+    "output_sha256": "5d6c9205d24707afbd21f5019899e574a36596a58f79292bbf647a330e4a0f52",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G13/f001.png",
+    "source_sha256": "9e86eb792fc8d93c9f3241c82a78a8caab6f49f0b79ca05dea47e9ce19d943a1",
+    "frame_zero_based": 0,
+    "output_sha256": "14a5ee99b2d8a7e4bef7683a7073e09557b3df1a47e9a6f9a778f67afcaa155f",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G13/f065.png",
+    "source_sha256": "9e86eb792fc8d93c9f3241c82a78a8caab6f49f0b79ca05dea47e9ce19d943a1",
+    "frame_zero_based": 64,
+    "output_sha256": "42db21e5f24219e542fd7e61496648dd6ccfcca26df7d7af7817999769925621",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G13/f125.png",
+    "source_sha256": "9e86eb792fc8d93c9f3241c82a78a8caab6f49f0b79ca05dea47e9ce19d943a1",
+    "frame_zero_based": 124,
+    "output_sha256": "82bf9ac7d33b80ae0a18bc177ebf0ad07005c15668671f310cb6d3abdad0225b",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G13/f189.png",
+    "source_sha256": "9e86eb792fc8d93c9f3241c82a78a8caab6f49f0b79ca05dea47e9ce19d943a1",
+    "frame_zero_based": 188,
+    "output_sha256": "b14ea584e05d7ac4f991d3bf632344373283a9d8cdab4494cfe82c87105c1cc8",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G13/f253.png",
+    "source_sha256": "9e86eb792fc8d93c9f3241c82a78a8caab6f49f0b79ca05dea47e9ce19d943a1",
+    "frame_zero_based": 252,
+    "output_sha256": "d17927cea7cd5ffc3267d4c3885f791f77e74e128a765b38e8ac89f9d8ebe08e",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G1/f001.png",
+    "source_sha256": "fadd0d1e8d5c37fa5874dff7746c1b31e8c08177c291c30e11aec41937e10070",
+    "frame_zero_based": 0,
+    "output_sha256": "09f63ad45c4492b18b5211b668641e3b9ffa3bc3f68bc04dd2933c981219cae6",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G1/f065.png",
+    "source_sha256": "fadd0d1e8d5c37fa5874dff7746c1b31e8c08177c291c30e11aec41937e10070",
+    "frame_zero_based": 64,
+    "output_sha256": "89bbcf78506338ab263dd983f5e3b617bdabc846c4e402dcdbb6605063715196",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G1/f125.png",
+    "source_sha256": "fadd0d1e8d5c37fa5874dff7746c1b31e8c08177c291c30e11aec41937e10070",
+    "frame_zero_based": 124,
+    "output_sha256": "c9462c9de94c2050dc8df46071297e351fe174e9c2be31f14c5ec27e9883d307",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G1/f189.png",
+    "source_sha256": "fadd0d1e8d5c37fa5874dff7746c1b31e8c08177c291c30e11aec41937e10070",
+    "frame_zero_based": 188,
+    "output_sha256": "1b6886d5338bcdbba4af149053c1ade02bff65097090cca15ab35d64fa5a114e",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-G1/f253.png",
+    "source_sha256": "fadd0d1e8d5c37fa5874dff7746c1b31e8c08177c291c30e11aec41937e10070",
+    "frame_zero_based": 252,
+    "output_sha256": "a8849b9a8a963c1c29a46aba5dac4538a07000c5099427b2a99862b022266c01",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-LBV2_FAST/f001.png",
+    "source_sha256": "39d18f6f27ca0996dce336a52aecaf482eadb534d4ca3d2cd11ea3cd36653f4d",
+    "frame_zero_based": 0,
+    "output_sha256": "61d10e0603b834f9453f84132cc38bcb7063067fa410125a132cead0b075ccde",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-LBV2_FAST/f065.png",
+    "source_sha256": "39d18f6f27ca0996dce336a52aecaf482eadb534d4ca3d2cd11ea3cd36653f4d",
+    "frame_zero_based": 64,
+    "output_sha256": "4e7332e83bdcbf2cd2258c10be406dd4bfb8d82f6c14d877bacaecd147c925c0",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-LBV2_FAST/f125.png",
+    "source_sha256": "39d18f6f27ca0996dce336a52aecaf482eadb534d4ca3d2cd11ea3cd36653f4d",
+    "frame_zero_based": 124,
+    "output_sha256": "a88b0015eab003f92b85185eb3c1e3d8076c12ddc98af33383545449525f8319",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-LBV2_FAST/f189.png",
+    "source_sha256": "39d18f6f27ca0996dce336a52aecaf482eadb534d4ca3d2cd11ea3cd36653f4d",
+    "frame_zero_based": 188,
+    "output_sha256": "e87fe60e53f37f87e28ee0207b2d92e610650ed60c61e2c0802765227bd9a909",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/shoreline-LBV2_FAST/f253.png",
+    "source_sha256": "39d18f6f27ca0996dce336a52aecaf482eadb534d4ca3d2cd11ea3cd36653f4d",
+    "frame_zero_based": 252,
+    "output_sha256": "cbc0553ebab158c1eaaff72807b2c7c13b53bd6d76efc1ccc0ed1c8374027b78",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G10/f001.png",
+    "source_sha256": "a018585e09ea93ea5f4833d634719e743f658026dae10a8c3baae7bcd995751f",
+    "frame_zero_based": 0,
+    "output_sha256": "0d699dbe2230f182ca6635a7c0eb84f16a54698e9b456e76ac764fda8c85af1d",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G10/f065.png",
+    "source_sha256": "a018585e09ea93ea5f4833d634719e743f658026dae10a8c3baae7bcd995751f",
+    "frame_zero_based": 64,
+    "output_sha256": "45d71dc63e83161e371485787c5962011ee8841cc4daa6e30d203ee3922148ff",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G10/f125.png",
+    "source_sha256": "a018585e09ea93ea5f4833d634719e743f658026dae10a8c3baae7bcd995751f",
+    "frame_zero_based": 124,
+    "output_sha256": "56fafc18d2341acbe3281f1fcd3a49acf2b3095fcad19a912c2608e57750ad0d",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G10/f189.png",
+    "source_sha256": "a018585e09ea93ea5f4833d634719e743f658026dae10a8c3baae7bcd995751f",
+    "frame_zero_based": 188,
+    "output_sha256": "cdcc067a0af38f108446c2aeefae0f52f01bf389eb205afee225bea6140600da",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G10/f253.png",
+    "source_sha256": "a018585e09ea93ea5f4833d634719e743f658026dae10a8c3baae7bcd995751f",
+    "frame_zero_based": 252,
+    "output_sha256": "2dfd4df3d1d41a47ed790026b3dfc77b36d32d5d153c3f36ddf72ceddf34fda3",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G13/f001.png",
+    "source_sha256": "af53d3a0d517f4627257b808805dccce07f7a2b7f5c6d96b0c906c9004016353",
+    "frame_zero_based": 0,
+    "output_sha256": "6dd2286dc77cbb9d4b8a62710ffa6a713399bc13862d0d6f666f26e603338c7a",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G13/f065.png",
+    "source_sha256": "af53d3a0d517f4627257b808805dccce07f7a2b7f5c6d96b0c906c9004016353",
+    "frame_zero_based": 64,
+    "output_sha256": "52ad54077219e570f7fb931c30cc0dba76c55810a636348f8a4a92417c82a59b",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G13/f125.png",
+    "source_sha256": "af53d3a0d517f4627257b808805dccce07f7a2b7f5c6d96b0c906c9004016353",
+    "frame_zero_based": 124,
+    "output_sha256": "0b522dcf64a59cef97e6a0c5089cf3ee63a6823247157ab21a150722a4371fe0",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G13/f189.png",
+    "source_sha256": "af53d3a0d517f4627257b808805dccce07f7a2b7f5c6d96b0c906c9004016353",
+    "frame_zero_based": 188,
+    "output_sha256": "1884413967fe9b87807a8d151a5ab7d33bcf5debb440573ed56e1cad38959b32",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G13/f253.png",
+    "source_sha256": "af53d3a0d517f4627257b808805dccce07f7a2b7f5c6d96b0c906c9004016353",
+    "frame_zero_based": 252,
+    "output_sha256": "95dfb70fd9f4f1a455445eab5fb01a705216b6b3cd001f924e3c638945d19c58",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G1/f001.png",
+    "source_sha256": "174b2e9590360b02a34fa6eadfea561b12b17c8352bfe54720abf4e9a66b9e42",
+    "frame_zero_based": 0,
+    "output_sha256": "39291a28c78948a9e880c42f94014a601abb5b1ed079eff8c9e6be281e6c0a23",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G1/f065.png",
+    "source_sha256": "174b2e9590360b02a34fa6eadfea561b12b17c8352bfe54720abf4e9a66b9e42",
+    "frame_zero_based": 64,
+    "output_sha256": "eb1334f7b8f99f9e9aa6731c0f3d1081a8bdaac111801f83e0e1ff84734fd403",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G1/f125.png",
+    "source_sha256": "174b2e9590360b02a34fa6eadfea561b12b17c8352bfe54720abf4e9a66b9e42",
+    "frame_zero_based": 124,
+    "output_sha256": "08098663875dd9ac774626ab83985360ea3547d7efe111781a3db0bdb8fb7bdf",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G1/f189.png",
+    "source_sha256": "174b2e9590360b02a34fa6eadfea561b12b17c8352bfe54720abf4e9a66b9e42",
+    "frame_zero_based": 188,
+    "output_sha256": "14a48b0d5c362e2fb875b882a291436ec03c41fa1d9b8001830f4f418256de32",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-G1/f253.png",
+    "source_sha256": "174b2e9590360b02a34fa6eadfea561b12b17c8352bfe54720abf4e9a66b9e42",
+    "frame_zero_based": 252,
+    "output_sha256": "819874b817359b76a060a2dce7bcc667d9d0b2d2bde1db4c9bd9f4785f98847c",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-LBV2_FAST/f001.png",
+    "source_sha256": "ac056b1edfbfe1fff86270e05fe21f1fe91bf91dd425f76c50eb0aed95c3a861",
+    "frame_zero_based": 0,
+    "output_sha256": "d84c7c93e5be003c5fbbd42cfc5cfd9b70f614ba857f5409dac6bb706136cb60",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-LBV2_FAST/f065.png",
+    "source_sha256": "ac056b1edfbfe1fff86270e05fe21f1fe91bf91dd425f76c50eb0aed95c3a861",
+    "frame_zero_based": 64,
+    "output_sha256": "cf420819812a64bf9e1817ac709747d7288be86bc42cbe850f307c9c169c3f6b",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-LBV2_FAST/f125.png",
+    "source_sha256": "ac056b1edfbfe1fff86270e05fe21f1fe91bf91dd425f76c50eb0aed95c3a861",
+    "frame_zero_based": 124,
+    "output_sha256": "708ad110ff1e7a4d2b9e9d7b7ee3556771675625d38d5ddaaaf5015f9757cc4f",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-LBV2_FAST/f189.png",
+    "source_sha256": "ac056b1edfbfe1fff86270e05fe21f1fe91bf91dd425f76c50eb0aed95c3a861",
+    "frame_zero_based": 188,
+    "output_sha256": "0089661cf5a33ccc62921371c9de4cb917b3a79cb04df6ff50f5292c36c0d853",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/waterfront-LBV2_FAST/f253.png",
+    "source_sha256": "ac056b1edfbfe1fff86270e05fe21f1fe91bf91dd425f76c50eb0aed95c3a861",
+    "frame_zero_based": 252,
+    "output_sha256": "288da8e1c87e31d1d4dc8f0a1c1e4fdc0a5eeef565d558281bd1df95329831c2",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G10/f001.png",
+    "source_sha256": "c24b3834eccafe9ff3f9511dc4aa96885f25f3d714026594ff280ebe1fd97a2f",
+    "frame_zero_based": 0,
+    "output_sha256": "eeeef339d7e8bd29f88daf94dfd6bdee30be99baffa6ab9bbe178f1ad117ecaa",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G10/f065.png",
+    "source_sha256": "c24b3834eccafe9ff3f9511dc4aa96885f25f3d714026594ff280ebe1fd97a2f",
+    "frame_zero_based": 64,
+    "output_sha256": "4508db43919b11492d763a8664a97ed33fcd4a61c38ea9cd2565feaa81695e70",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G10/f125.png",
+    "source_sha256": "c24b3834eccafe9ff3f9511dc4aa96885f25f3d714026594ff280ebe1fd97a2f",
+    "frame_zero_based": 124,
+    "output_sha256": "fb8c0758e633c5f7b0aeed7b974d71ed6c4c47f478c6b192b8cab5fb84788f40",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G10/f189.png",
+    "source_sha256": "c24b3834eccafe9ff3f9511dc4aa96885f25f3d714026594ff280ebe1fd97a2f",
+    "frame_zero_based": 188,
+    "output_sha256": "9be9fb1b74e35fdaac02dcf9a3796c5e9abd4d4b177ce345e19e04e94c055df5",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G10/f253.png",
+    "source_sha256": "c24b3834eccafe9ff3f9511dc4aa96885f25f3d714026594ff280ebe1fd97a2f",
+    "frame_zero_based": 252,
+    "output_sha256": "b1ff2f6476fcbd44eecb35b6db80f248b37f9e289c6c09b69914ba20a994e9de",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G13/f001.png",
+    "source_sha256": "ba176f5647b7755ef7718eb3d0fd856b7e27a71458ba4594121e9c89f6956e35",
+    "frame_zero_based": 0,
+    "output_sha256": "d8cb3623861441aee96e7f5971f168fcd573bdfbd487a2184e9488de29a732b4",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G13/f065.png",
+    "source_sha256": "ba176f5647b7755ef7718eb3d0fd856b7e27a71458ba4594121e9c89f6956e35",
+    "frame_zero_based": 64,
+    "output_sha256": "f82e84148eb99a39f3208ac51c1d1c9510acd89528c9921e28cdd047ec1b46e5",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G13/f125.png",
+    "source_sha256": "ba176f5647b7755ef7718eb3d0fd856b7e27a71458ba4594121e9c89f6956e35",
+    "frame_zero_based": 124,
+    "output_sha256": "bfc15993296551eab66cac22cf3f5ba3dfac6ef763b888aab7540d829ed144f9",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G13/f189.png",
+    "source_sha256": "ba176f5647b7755ef7718eb3d0fd856b7e27a71458ba4594121e9c89f6956e35",
+    "frame_zero_based": 188,
+    "output_sha256": "c22c52c174e02d5a752cadc4634c6a919584659032959396506f6cd3fc8feafc",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G13/f253.png",
+    "source_sha256": "ba176f5647b7755ef7718eb3d0fd856b7e27a71458ba4594121e9c89f6956e35",
+    "frame_zero_based": 252,
+    "output_sha256": "0808f955dcb209f25492d787ff7d8cf2280869fabb2ef25566d0f817549e9070",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-LBV2_FAST/f001.png",
+    "source_sha256": "1544efc3b4d6d08fb609fc07082b9f2f4ae5ec6caf696739d16b7961b3bc3e9d",
+    "frame_zero_based": 0,
+    "output_sha256": "2234a33b8c7bacb3a006cd16c6fbe6d7ba82034d8615af99a0026c531541c08c",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-LBV2_FAST/f065.png",
+    "source_sha256": "1544efc3b4d6d08fb609fc07082b9f2f4ae5ec6caf696739d16b7961b3bc3e9d",
+    "frame_zero_based": 64,
+    "output_sha256": "25314b4dd3d20620a2b372051234827aadaf502a2e84b287362bbffd2575a769",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-LBV2_FAST/f125.png",
+    "source_sha256": "1544efc3b4d6d08fb609fc07082b9f2f4ae5ec6caf696739d16b7961b3bc3e9d",
+    "frame_zero_based": 124,
+    "output_sha256": "3176d3e658607b3ac2d6f417462119f169139713a569452768ab7f0fe9a6a974",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-LBV2_FAST/f189.png",
+    "source_sha256": "1544efc3b4d6d08fb609fc07082b9f2f4ae5ec6caf696739d16b7961b3bc3e9d",
+    "frame_zero_based": 188,
+    "output_sha256": "868a805ef1863bda3a956ef72d5e77422322c76c218abff4387cf48e8563828c",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-LBV2_FAST/f253.png",
+    "source_sha256": "1544efc3b4d6d08fb609fc07082b9f2f4ae5ec6caf696739d16b7961b3bc3e9d",
+    "frame_zero_based": 252,
+    "output_sha256": "e9fd92cb1bd03b0c6ca268d5f865be49e43b86b433c9cf38a86e0b6ade92d757",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G1/f001.png",
+    "source_sha256": "550174dae395954fad61ef6e8268e7de205af41001edeb341fba460f9a9cd890",
+    "frame_zero_based": 0,
+    "output_sha256": "b57983b968bf71e463dbce24c8ab1d78a911e21bcdb515fe82b8007ebb88fec7",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G1/f065.png",
+    "source_sha256": "550174dae395954fad61ef6e8268e7de205af41001edeb341fba460f9a9cd890",
+    "frame_zero_based": 64,
+    "output_sha256": "a9cb01844074bda4b8bf2ee728cbe97496a19227c5fd090dd47d058c966310f3",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G1/f125.png",
+    "source_sha256": "550174dae395954fad61ef6e8268e7de205af41001edeb341fba460f9a9cd890",
+    "frame_zero_based": 124,
+    "output_sha256": "3543323e98e00e8799d2dbff80651d39dff9016fe6aeb8a1a2dcce3714ad724d",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G1/f189.png",
+    "source_sha256": "550174dae395954fad61ef6e8268e7de205af41001edeb341fba460f9a9cd890",
+    "frame_zero_based": 188,
+    "output_sha256": "a828db4c1042c649fcbe4151f757076799fdcf186e57cf233d580ea33077336e",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/stairwell-G1/f253.png",
+    "source_sha256": "550174dae395954fad61ef6e8268e7de205af41001edeb341fba460f9a9cd890",
+    "frame_zero_based": 252,
+    "output_sha256": "fa0064f8cc530b0c8d3a374b8223e551719785efedf769129e7816c7beb1685d",
+    "operation": "exact decoded video frame, full view, native 832x480 lossless PNG; no resizing or interpolation"
+  },
+  {
+    "file": "assets/images/social-preview.png",
+    "source_sha256": "89b9e120e070cee2f4136b04c5d168b5f4e2ff583b5c55c798016e84aa7a58cb",
+    "output_sha256": "9c641b7bbe360aff08aed8eedc0e27a98bfd7abca40c69ee8d34b9777e85b3cd",
+    "operation": "lossless PNG sharing-card layout from native keyframes; not a scientific original frame",
+    "inputs": [
+      {
+        "file": "assets/images/living-G13/f381.png",
+        "sha256": "3871ee8846426f8f6e79c48d4d0f70065ca7af0293f384b8cf400afbabfc12b6"
+      },
+      {
+        "file": "assets/images/living-G10/f381.png",
+        "sha256": "f68c844d57268d09174794ab4ffd2c2658c0ced6004900bf7f085ec19f5a8484"
+      }
+    ]
+  },
+  {
+    "file": "assets/documents/cohereworld-overview.pdf",
+    "source_sha256": "63d68d2045d46b6023c39921ba6b9fd28ebe7f53abbec2822006cd4f4b4e63d7",
+    "output_sha256": "63d68d2045d46b6023c39921ba6b9fd28ebe7f53abbec2822006cd4f4b4e63d7",
+    "operation": "byte-identical copy",
+    "source_ppt_sha256": "4e477669ae20f86102c9f17ed334f500fc6115800334e002c1aa8c5fafd2142a",
+    "raster_compression": "lossless",
+    "reduce_image_resolution": false
+  },
+  {
+    "file": "assets/images/overview.svg",
+    "source_sha256": "63d68d2045d46b6023c39921ba6b9fd28ebe7f53abbec2822006cd4f4b4e63d7",
+    "output_sha256": "2d01cf13c9f306c39a7586cda7e3c57e391996245f4f962cfe224599d784c5e7",
+    "operation": "vector SVG from fresh lossless PDF export of final editable PPT; no raster image downsampling",
+    "source_ppt_sha256": "4e477669ae20f86102c9f17ed334f500fc6115800334e002c1aa8c5fafd2142a",
+    "raster_compression": "lossless",
+    "reduce_image_resolution": false
+  },
+  {
+    "file": "assets/documents/coherebench-overview.pdf",
+    "source_sha256": "72f2a672ebc9a5da29b89fee217db3faf593ad47011260b514e7b234ee5ee58b",
+    "output_sha256": "72f2a672ebc9a5da29b89fee217db3faf593ad47011260b514e7b234ee5ee58b",
+    "operation": "byte-identical copy",
+    "source_ppt_sha256": "40d0f23dbb9a7d158a7139c837cb2015557d2abe7edbce713a6dfc93691f1ef5",
+    "raster_compression": "lossless",
+    "reduce_image_resolution": false
+  },
+  {
+    "file": "assets/images/benchmark.svg",
+    "source_sha256": "72f2a672ebc9a5da29b89fee217db3faf593ad47011260b514e7b234ee5ee58b",
+    "output_sha256": "f19d6f7249bcb2af9abadcf5d40ce3a6837d00717fe36abc6b5c9ece5c88d42b",
+    "operation": "vector SVG from fresh lossless PDF export of final editable PPT; no raster image downsampling",
+    "source_ppt_sha256": "40d0f23dbb9a7d158a7139c837cb2015557d2abe7edbce713a6dfc93691f1ef5",
+    "raster_compression": "lossless",
+    "reduce_image_resolution": false
+  },
+  {
+    "file": "assets/documents/coheredata-overview.pdf",
+    "source_sha256": "58040729ad576f0d0d5ed2c3981684cc70666c06b03b9721d37838f3de7bb7bf",
+    "output_sha256": "58040729ad576f0d0d5ed2c3981684cc70666c06b03b9721d37838f3de7bb7bf",
+    "operation": "byte-identical copy",
+    "source_ppt_sha256": "56d468e46548d59747d64f34efab0b437ba33aba2a2cd90e8c199c3f93a531f9",
+    "raster_compression": "lossless",
+    "reduce_image_resolution": false
+  },
+  {
+    "file": "assets/images/data.svg",
+    "source_sha256": "58040729ad576f0d0d5ed2c3981684cc70666c06b03b9721d37838f3de7bb7bf",
+    "output_sha256": "06f462ef0c274b1eb16d3fb64635195020ba70fd8af80b272d4d4008a1bc1ea1",
+    "operation": "vector SVG from fresh lossless PDF export of final editable PPT; no raster image downsampling",
+    "source_ppt_sha256": "56d468e46548d59747d64f34efab0b437ba33aba2a2cd90e8c199c3f93a531f9",
+    "raster_compression": "lossless",
+    "reduce_image_resolution": false
+  }
+]

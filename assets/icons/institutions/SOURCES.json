@@ -1,0 +1,32 @@
+[
+  {
+    "file": "tsinghua.jpg",
+    "source": "https://vi.tsinghua.edu.cn/__local/8/1C/21/2F02A66E31BF084FE340463BB47_B9A95F73_185BC.jpg",
+    "bytes": 99772,
+    "sha256": "90132d030d8a70f9d21375c85d8a0c614d44a6201ab82200067b10aca38986a8"
+  },
+  {
+    "file": "nju.png",
+    "source": "https://www.nju.edu.cn/__local/4/81/91/933EF9C61ACF5971DA6199AB314_2BA4B2CC_E3AA.png",
+    "bytes": 58282,
+    "sha256": "fd5ab1e5a5e2c0df92d7771752b12ff9a44656a4bd83c97b4ac83760f730dee8"
+  },
+  {
+    "file": "ustc.png",
+    "source": "https://www.urongda.com/images/normal/medium/university-of-science-and-technology-of-china-logo-1024px.png",
+    "bytes": 167907,
+    "sha256": "7fbd23d209efcd6c9d08139c89b1d6f354736a0e5ac025fb3ea27ce9a129f550"
+  },
+  {
+    "file": "hust.png",
+    "source": "https://urongda.com/images/normal/medium/huazhong-university-of-science-and-technology-logo-1024px.png",
+    "bytes": 216893,
+    "sha256": "98a61674d96c2bf89a57306386f794fb6f65f2a335d96dbad416ef43c25f9fef"
+  },
+  {
+    "file": "longcat.png",
+    "source": "https://meituan-longcat.github.io/WBench/imgs/longcat-color.png",
+    "bytes": 5798,
+    "sha256": "521dbdc2bf5cc1f65eed7fc903a3121066f944ce65d4df90ebef88ae61fd4b0b"
+  }
+]
