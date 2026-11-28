@@ -2,7 +2,7 @@
 const D = window.COHERE_DATA;
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
-const state = { task: D.cases[0].task, scene: D.cases[0], comparison: 'G13', four: false, playing: false, frame: 1, speed: 1, generation: 0, cross: 'views', offset: '8', horizon: '381', kind: 'coherebench' };
+const state = { task: D.cases[0].task, scene: D.cases[0], comparison: 'G1', four: false, playing: false, frame: 1, speed: 1, generation: 0, cross: 'views', offset: '8', horizon: '381', kind: 'coherebench' };
 const lastSceneByTask = Object.fromEntries(['Repeated Loop','Single Loop'].map(task=>[task,D.cases.find(c=>c.task===task)?.id]));
 let videos = [], raf = 0, manualPause = false, referenceOpen = false, autoStarted = false, referenceMode = 'initial', showCrossMask = false;
 const playIcon = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 10 6-10 6z"/></svg>';
