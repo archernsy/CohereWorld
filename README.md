@@ -15,7 +15,11 @@ Serve this directory with a static HTTP server, or use the supplied local previe
 
 Official instructions: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-No repository or public deployment has been created by this delivery. The author should set the final domain and absolute social-preview image URL when the public URL is known.
+Public project page: https://archernsy.github.io/CohereWorld/
+
+Repository: https://github.com/archernsy/CohereWorld
+
+GitHub Pages publishes the main branch from the repository root. Keep this account and repository path to preserve the public URL across updates. Open Graph and canonical URLs use this address.
 
 ## Edit
 
