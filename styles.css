@@ -295,6 +295,11 @@ main > section:not(.hero) .eyebrow { font-size: 22px; font-weight: 750; letter-s
   .site-header nav { gap: 10px; }
 }
 
+/* Leave room for the full paper label beside the arXiv link. */
+@media (min-width: 701px) {
+  .hero-actions .button { padding-inline: 14px; }
+}
+
 /* Keep the two paper links together on small screens. */
 @media (max-width: 700px) {
   .hero-actions {
@@ -307,8 +312,14 @@ main > section:not(.hero) .eyebrow { font-size: 22px; font-weight: 750; letter-s
   .hero-actions .button { min-height: 44px; padding: 8px 3px; gap: 5px; }
   .hero-actions .release-pending { flex-direction: column; }
   .hero-actions .resource-label { gap: 4px; }
+  .hero-actions [data-resource="pdf"] .resource-label {
+    flex-direction: column;
+    white-space: normal;
+    gap: 2px;
+    line-height: 1.2;
+  }
+  .hero-actions [data-resource="pdf"] .resource-icon { display: none; }
 }
 @media (max-width: 386px) {
-  .hero-actions [data-resource="pdf"] small { display: none; }
   .hero-actions .huggingface-icon { display: none; }
 }
