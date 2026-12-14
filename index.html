@@ -24,7 +24,7 @@
 <meta name="citation_arxiv_id" content="2612.02452">
 <meta name="citation_pdf_url" content="https://archernsy.github.io/CohereWorld/CohereWorld.pdf">
 <title>CohereWorld · Spatial & Long-Horizon Consistency</title>
-<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=2357aa086b05">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=5ca23efbc3b2">
 <script src="data.js" defer></script><script src="app.js?v=c130751e7ab5" defer></script>
 <script>
 if (location.origin === 'https://archernsy.github.io' && /^\/CohereWorld(?:\/|$)/.test(location.pathname)) {
@@ -33,6 +33,21 @@ if (location.origin === 'https://archernsy.github.io' && /^\/CohereWorld(?:\/|$)
   counter.dataset.goatcounter = 'https://cohereworld.goatcounter.com/count';
   counter.src = '/CohereWorld/assets/vendor/goatcounter/count-2.7.0.js';
   document.head.appendChild(counter);
+
+  document.addEventListener('DOMContentLoaded', async () => {
+    const visits = document.getElementById('visit-count');
+    try {
+      const url = new URL('/counter/%2FCohereWorld.json', counter.dataset.goatcounter);
+      const response = await fetch(url, { credentials: 'omit', referrerPolicy: 'no-referrer' });
+      if (!response.ok) return;
+      const { count } = await response.json();
+      if (!/^\d[\d,.\s]*$/.test(count)) return;
+      visits.querySelector('span').textContent = count + (String(count) === '1' ? ' visit' : ' visits');
+      visits.hidden = false;
+    } catch {
+      // Keep the counter hidden if the public endpoint is unavailable.
+    }
+  });
 }
 </script>
 </head>
@@ -200,7 +215,18 @@ if (location.origin === 'https://archernsy.github.io' && /^\/CohereWorld(?:\/|$)
   url={https://arxiv.org/abs/2612.02452},
 }</pre></div></div></section>
 </main>
-<footer class="wrap"><a class="footer-brand" href="#top">CohereWorld</a><p>Spatial & long-horizon consistency in interactive world models</p><a href="assets/data/media-provenance.json" target="_blank" rel="noopener">Media provenance</a></footer>
+<footer class="wrap">
+  <a class="footer-brand" href="#top">CohereWorld</a>
+  <p>Spatial & long-horizon consistency in interactive world models</p>
+  <span id="visit-count" hidden>
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+      <path d="M1.5 12S5.2 5 12 5s10.5 7 10.5 7S18.8 19 12 19 1.5 12 1.5 12Z"/>
+      <circle cx="12" cy="12" r="3.3"/>
+    </svg>
+    <span></span>
+  </span>
+  <a href="assets/data/media-provenance.json" target="_blank" rel="noopener">Media provenance</a>
+</footer>
 <dialog id="lightbox"><form method="dialog"><button class="close-dialog" aria-label="Close enlarged figure">×</button></form><h2 id="lightbox-title"></h2><img id="lightbox-image" alt=""></dialog>
 <div class="toast" id="toast" role="status" hidden></div>
 <noscript><p class="wrap">Enable JavaScript for synchronized playback, interactive results, and the BibTeX copy button.</p></noscript>

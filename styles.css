@@ -323,3 +323,16 @@ main > section:not(.hero) .eyebrow { font-size: 22px; font-weight: 750; letter-s
 @media (max-width: 386px) {
   .hero-actions .huggingface-icon { display: none; }
 }
+
+/* Match the visit counter on the author’s homepage. */
+#visit-count {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  white-space: nowrap;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 480px) {
+  #visit-count { order: 1; flex-basis: 100%; justify-content: center; }
+}
